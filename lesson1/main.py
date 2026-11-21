@@ -48,3 +48,14 @@ print(wibbly / 5)
 print((wibbly + 2)[:10])
 
 print(wibbly[299:400:2])
+
+
+print(wibbly % 7 == 0)
+print(wibbly[wibbly % 7 == 0])
+print(wibbly[wibbly != 12])
+
+print(wibbly[wibbly > 20])
+
+print(twodfancy[:10, 1:3])
+
+print((lambda x : x * 3 + 2)(fancyarray))
