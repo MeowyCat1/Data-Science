@@ -1,0 +1,888 @@
+,Survived,Pclass,Name,Sex,Age,Siblings/Spouses Aboard,Parents/Children Aboard,Moneeeey,Discount,Firstname,Surname
+275,0,2,mr. francis parkes,male,21.0,0,0,0.0,0.0,francis,parkes
+478,0,2,mr. anthony wood frost,male,37.0,0,0,0.0,0.0,anthony,frost
+411,0,2,mr. alfred fleming cunningham,male,22.0,0,0,0.0,0.0,alfred,cunningham
+594,0,3,mr. alfred johnson,male,49.0,0,0,0.0,0.0,alfred,johnson
+630,0,1,mr. william henry marsh parr,male,30.0,0,0,0.0,0.0,william,parr
+300,0,3,mr. william cahoone jr johnson,male,19.0,0,0,0.0,0.0,william,johnson
+671,0,2,mr. ennis hastings watson,male,19.0,0,0,0.0,0.0,ennis,watson
+269,1,3,mr. william henry tornquist,male,25.0,0,0,0.0,0.0,william,tornquist
+261,0,1,mr. william harrison,male,40.0,0,0,0.0,0.0,william,harrison
+728,0,2,mr. robert j knight,male,41.0,0,0,0.0,0.0,robert,knight
+178,0,3,mr. lionel leonard,male,36.0,0,0,0.0,0.0,lionel,leonard
+802,0,1,mr. thomas jr andrews,male,39.0,0,0,0.0,0.0,thomas,andrews
+463,0,2,mr. william campbell,male,21.0,0,0,0.0,0.0,william,campbell
+818,0,1,jonkheer. john george reuchlin,male,38.0,0,0,0.0,0.0,john,reuchlin
+811,0,1,mr. richard fry,male,39.0,0,0,0.0,0.0,richard,fry
+376,0,3,mr. tannous betros,male,20.0,0,0,4.0125,0.40125000000000005,tannous,betros
+868,0,1,mr. frans olof carlsson,male,33.0,0,0,5.0,0.5,frans,carlsson
+324,0,3,mr. johan hansen nysveen,male,61.0,0,0,6.2375,0.62375,johan,nysveen
+839,0,3,mr. peter l lemberopolous,male,34.5,0,0,6.4375,0.64375,peter,lemberopolous
+814,0,3,mr. john fredrik alexander holm,male,43.0,0,0,6.45,0.645,john,holm
+201,0,3,mr. jakob alfred johanson,male,34.0,0,0,6.4958,0.64958,jakob,johanson
+369,0,3,mr. jakob alfred wiklund,male,18.0,1,0,6.4958,0.64958,jakob,wiklund
+651,0,3,miss. hanora hegarty,female,18.0,0,0,6.75,0.675,hanora,hegarty
+142,0,3,mr. jeremiah burke,male,19.0,0,0,6.75,0.675,jeremiah,burke
+409,0,3,mr. henry hart,male,27.0,0,0,6.8583,0.68583,henry,hart
+821,0,3,mr. john flynn,male,36.0,0,0,6.95,0.6950000000000001,john,flynn
+800,1,3,mr. oskar arvid hedman,male,27.0,0,0,6.975,0.6975,oskar,hedman
+128,0,3,mr. johan ekstrom,male,45.0,0,0,6.975,0.6975,johan,ekstrom
+474,0,3,mr. lewis richard braund,male,29.0,1,0,7.0458,0.70458,lewis,braund
+209,0,3,mr. ahmed ali,male,24.0,0,0,7.05,0.7050000000000001,ahmed,ali
+880,0,3,mr. henry jr sutehall,male,25.0,0,0,7.05,0.7050000000000001,henry,sutehall
+780,0,3,mr. william ali,male,25.0,0,0,7.05,0.7050000000000001,william,ali
+608,0,3,mr. jose neto jardin,male,21.0,0,0,7.05,0.7050000000000001,jose,jardin
+130,0,3,mr. domingos fernandeo coelho,male,20.0,0,0,7.05,0.7050000000000001,domingos,coelho
+462,0,3,mr. manuel estanslas goncalves,male,38.0,0,0,7.05,0.7050000000000001,manuel,goncalves
+361,0,3,mr. adola asim,male,35.0,0,0,7.05,0.7050000000000001,adola,asim
+628,0,3,mr. johan svensson lundahl,male,51.0,0,0,7.0542,0.70542,johan,lundahl
+717,0,3,mr. svend lauritz jensen,male,17.0,1,0,7.0542,0.70542,svend,jensen
+587,0,3,mr. matti rintamaki,male,35.0,0,0,7.125,0.7125,matti,rintamaki
+242,0,3,mr. matti alexanteri maenpaa,male,22.0,0,0,7.125,0.7125,matti,maenpaa
+430,0,3,mr. nikolai erland kallio,male,17.0,0,0,7.125,0.7125,nikolai,kallio
+757,0,3,mr. iisakki antino aijo nirva,male,41.0,0,0,7.125,0.7125,iisakki,nirva
+126,1,3,mr. fridtjof arne madsen,male,24.0,0,0,7.1417,0.7141700000000001,fridtjof,madsen
+595,0,3,mr. hanna boulos,male,18.0,0,0,7.225,0.7225,hanna,boulos
+550,1,3,mr. fahim leeni,male,22.0,0,0,7.225,0.7225,fahim,leeni
+871,1,3,miss. adele kiamie najib,female,15.0,0,0,7.225,0.7225,adele,najib
+352,0,3,mr. wazli yousif,male,23.0,0,0,7.225,0.7225,wazli,yousif
+519,0,3,mr. sarkis lahoud,male,35.0,0,0,7.225,0.7225,sarkis,lahoud
+658,0,3,mr. mohamed badt,male,40.0,0,0,7.225,0.7225,mohamed,badt
+19,1,3,the great and mighty sir borgle bangle bob the millionth,female,22.0,0,0,7.225,0.7225,great,millionth
+690,0,3,mr. khalil saad,male,25.0,0,0,7.225,0.7225,khalil,saad
+202,0,3,mr. gerious youseff,male,45.5,0,0,7.225,0.7225,gerious,youseff
+769,0,3,mr. dibo elias,male,29.0,0,0,7.225,0.7225,dibo,elias
+243,0,3,mr. sleiman attalah,male,30.0,0,0,7.225,0.7225,sleiman,attalah
+26,0,3,mr. farred chehab emir,male,26.0,0,0,7.225,0.7225,farred,emir
+794,0,3,mr. yousseff ibrahim shawah,male,30.0,0,0,7.2292,0.72292,yousseff,shawah
+776,1,3,miss. banoura ayoub,female,13.0,0,0,7.2292,0.72292,banoura,ayoub
+521,0,3,mr. fared kassem,male,18.0,0,0,7.2292,0.72292,fared,kassem
+528,0,3,mr. nakli toufik,male,17.0,0,0,7.2292,0.72292,nakli,toufik
+855,0,3,mr. raihed razi,male,30.0,0,0,7.2292,0.72292,raihed,razi
+758,1,3,mr. hanna assi barah,male,20.0,0,0,7.2292,0.72292,hanna,barah
+529,0,3,mr. joseph jr elias,male,17.0,1,1,7.2292,0.72292,joseph,elias
+59,0,3,mr. orsen sirayanian,male,22.0,0,0,7.2292,0.72292,orsen,sirayanian
+565,0,3,mr. tannous doharr,male,28.0,0,0,7.2292,0.72292,tannous,doharr
+56,0,3,mr. mansouer novel,male,28.5,0,0,7.2292,0.72292,mansouer,novel
+36,1,3,mr. hanna mamee,male,18.0,0,0,7.2292,0.72292,hanna,mamee
+828,0,3,mr. amin saad,male,30.0,0,0,7.2292,0.72292,amin,saad
+294,0,3,mr. mansour hanna,male,23.5,0,0,7.2292,0.72292,mansour,hanna
+350,0,3,mr. tannous elias,male,15.0,1,1,7.2292,0.72292,tannous,elias
+365,1,3,mrs. (mantoura boulos) moussa,female,35.0,0,0,7.2292,0.72292,(mantoura,moussa
+93,0,3,mr. daniel coxon,male,59.0,0,0,7.25,0.7250000000000001,daniel,coxon
+363,0,3,mr. mauritz nils martin adahl,male,30.0,0,0,7.25,0.7250000000000001,mauritz,adahl
+226,0,3,mr. john hall lovell,male,20.5,0,0,7.25,0.7250000000000001,john,lovell
+374,1,3,miss. aurora adelia landergren,female,22.0,0,0,7.25,0.7250000000000001,aurora,landergren
+249,0,3,mr. james george reed,male,18.0,0,0,7.25,0.7250000000000001,james,reed
+211,0,3,mr. john henry perkin,male,22.0,0,0,7.25,0.7250000000000001,john,perkin
+422,0,3,mr. phillippe wiseman,male,54.0,0,0,7.25,0.7250000000000001,phillippe,wiseman
+318,0,3,mr. samuel dennis,male,22.0,0,0,7.25,0.7250000000000001,samuel,dennis
+0,0,3,mr. owen harris braund,male,22.0,1,0,7.25,0.7250000000000001,owen,braund
+467,0,3,mr. arthur keefe,male,39.0,0,0,7.25,0.7250000000000001,arthur,keefe
+781,0,3,mr. abraham (david lishin) harmer,male,25.0,0,0,7.25,0.7250000000000001,abraham,harmer
+488,0,3,mr. einar windelov,male,21.0,0,0,7.25,0.7250000000000001,einar,windelov
+589,0,3,mr. william james elsbury,male,47.0,0,0,7.25,0.7250000000000001,william,elsbury
+153,0,3,mr. ole martin olsen,male,27.0,0,0,7.3125,0.7312500000000001,ole,olsen
+782,1,3,miss. anna sofia sjoblom,female,18.0,0,0,7.4958,0.74958,anna,sjoblom
+511,0,3,mr. satio coleff,male,24.0,0,0,7.4958,0.74958,satio,coleff
+660,0,3,mr. peju coleff,male,36.0,0,0,7.4958,0.74958,peju,coleff
+475,0,3,mr. nils august karlsson,male,22.0,0,0,7.5208,0.7520800000000001,nils,karlsson
+234,0,3,miss. alice phoebe harknett,female,21.0,0,0,7.55,0.755,alice,harknett
+646,1,3,miss. amy zillah elsie stanley,female,23.0,0,0,7.55,0.755,amy,stanley
+841,0,3,mr. anthony abbing,male,42.0,0,0,7.55,0.755,anthony,abbing
+645,0,3,mr. edward willey,male,21.0,0,0,7.55,0.755,edward,willey
+499,0,3,miss. bridget mary o'sullivan,female,21.0,0,0,7.6292,0.76292,bridget,o'sullivan
+696,0,3,mr. adolf mathias nicolai olsen humblen,male,42.0,0,0,7.65,0.7650000000000001,adolf,humblen
+74,0,3,mr. sigurd hansen moen,male,25.0,0,0,7.65,0.7650000000000001,sigurd,moen
+712,0,3,mr. peter andreas lauritz andersen soholt,male,19.0,0,0,7.65,0.7650000000000001,peter,soholt
+105,1,3,miss. anna kristine salkjelsvik,female,21.0,0,0,7.65,0.7650000000000001,anna,salkjelsvik
+465,0,3,mr. james scanlan,male,22.0,0,0,7.725,0.7725,james,scanlan
+386,0,3,mr. matthew sadlier,male,19.0,0,0,7.7292,0.77292,matthew,sadlier
+694,1,3,miss. katherine mullens,female,19.0,0,0,7.7333,0.7733300000000001,katherine,mullens
+418,0,3,mr. david charters,male,21.0,0,0,7.7333,0.7733300000000001,david,charters
+626,0,3,mr. patrick d o'connell,male,18.0,0,0,7.7333,0.7733300000000001,patrick,o'connell
+155,1,3,miss. katherine gilnagh,female,16.0,0,0,7.7333,0.7733300000000001,katherine,gilnagh
+723,1,3,miss. margareth mannion,female,28.0,0,0,7.7375,0.77375,margareth,mannion
+774,0,3,mr. thomas j kilgannon,male,22.0,0,0,7.7375,0.77375,thomas,kilgannon
+700,0,3,mr. martin gallagher,male,25.0,0,0,7.7417,0.77417,martin,gallagher
+771,0,3,mr. pehr fabian oliver malkolm myhrman,male,18.0,0,0,7.75,0.775,pehr,myhrman
+197,1,3,miss. margaret madigan,female,21.0,0,0,7.75,0.775,margaret,madigan
+195,0,3,mr. robert mernagh,male,28.0,0,0,7.75,0.775,robert,mernagh
+213,0,3,mr. philip kiernan,male,22.0,1,0,7.75,0.775,philip,kiernan
+763,0,3,miss. mary mangan,female,30.5,0,0,7.75,0.775,mary,mangan
+786,0,3,mr. andrew keane,male,20.0,0,0,7.75,0.775,andrew,keane
+824,1,3,mr. thomas joseph mccormack,male,19.0,0,0,7.75,0.775,thomas,mccormack
+772,0,3,mr. roger tobin,male,20.0,0,0,7.75,0.775,roger,tobin
+207,1,3,miss. helen carr,female,16.0,0,0,7.75,0.775,helen,carr
+278,0,3,mr. frank duane,male,65.0,0,0,7.75,0.775,frank,duane
+262,0,3,miss. delia henry,female,21.0,0,0,7.75,0.775,delia,henry
+456,0,3,mr. maurice o'connor,male,17.0,0,0,7.75,0.775,maurice,o'connor
+425,0,3,mr. james flynn,male,28.0,0,0,7.75,0.775,james,flynn
+498,0,3,miss. mary canavan,female,21.0,0,0,7.75,0.775,mary,canavan
+404,0,3,mr. carl/charles peter widegren,male,51.0,0,0,7.75,0.775,carl/charles,widegren
+507,1,3,mr. eugene patrick daly,male,29.0,0,0,7.75,0.775,eugene,daly
+366,1,3,miss. annie jermyn,female,22.0,0,0,7.75,0.775,annie,jermyn
+522,0,3,mr. james farrell,male,40.5,0,0,7.75,0.775,james,farrell
+557,0,3,mr. thomas rowan morrow,male,30.0,0,0,7.75,0.775,thomas,morrow
+570,1,3,miss. mary kelly,female,22.0,0,0,7.75,0.775,mary,kelly
+590,0,3,miss. mary bourke,female,40.0,0,2,7.75,0.775,mary,bourke
+610,0,3,mr. john horgan,male,22.0,0,0,7.75,0.775,john,horgan
+298,1,3,miss. anna katherine kelly,female,20.0,0,0,7.75,0.775,anna,kelly
+287,1,3,miss. kate connolly,female,22.0,0,0,7.75,0.775,kate,connolly
+274,0,3,miss. augusta charlotta lindblom,female,45.0,0,0,7.75,0.775,augusta,lindblom
+272,1,3,miss. hanora healy,female,33.0,0,0,7.75,0.775,hanora,healy
+745,0,3,mr. michael connaghton,male,31.0,0,0,7.75,0.775,michael,connaghton
+140,1,3,miss. anna sofia nysten,female,22.0,0,0,7.75,0.775,anna,nysten
+886,0,3,mr. patrick dooley,male,32.0,0,0,7.75,0.775,patrick,dooley
+46,1,3,miss. bridget o'driscoll,female,27.0,0,0,7.75,0.775,bridget,o'driscoll
+32,1,3,miss. mary agatha glynn,female,18.0,0,0,7.75,0.775,mary,glynn
+115,0,3,mr. patrick connors,male,70.5,0,0,7.75,0.775,patrick,connors
+125,0,3,mr. martin mcmahon,male,19.0,0,0,7.75,0.775,martin,mcmahon
+406,0,3,mr. hans martin monsen birkeland,male,21.0,0,0,7.775,0.7775000000000001,hans,birkeland
+801,0,3,mr. karl johan johansson,male,31.0,0,0,7.775,0.7775000000000001,karl,johansson
+230,0,3,mr. bengt edvin larsson,male,29.0,0,0,7.775,0.7775000000000001,bengt,larsson
+551,1,3,miss. velin ohman,female,22.0,0,0,7.775,0.7775000000000001,velin,ohman
+106,1,3,mr. albert johan moss,male,29.0,0,0,7.775,0.7775000000000001,albert,moss
+803,0,3,miss. ellen natalia pettersson,female,18.0,0,0,7.775,0.7775000000000001,ellen,pettersson
+847,0,3,mr. johan svensson,male,74.0,0,0,7.775,0.7775000000000001,johan,svensson
+760,0,3,mr. hans linus eklund,male,16.0,0,0,7.775,0.7775000000000001,hans,eklund
+672,0,3,mr. gustaf hjalmar edvardsson,male,18.0,0,0,7.775,0.7775000000000001,gustaf,edvardsson
+245,0,3,miss. agda thorilda viktoria lindahl,female,25.0,0,0,7.775,0.7775000000000001,agda,lindahl
+161,0,3,mr. john viktor bengtsson,male,26.0,0,0,7.775,0.7775000000000001,john,bengtsson
+715,0,3,mr. malkolm joackim johnson,male,33.0,0,0,7.775,0.7775000000000001,malkolm,johnson
+265,1,3,mr. ernst ulrik persson,male,25.0,1,0,7.775,0.7775000000000001,ernst,persson
+377,0,3,mr. karl gideon gustafsson,male,19.0,0,0,7.775,0.7775000000000001,karl,gustafsson
+439,0,3,mr. johan emil petterson,male,25.0,1,0,7.775,0.7775000000000001,johan,petterson
+664,0,3,mr. knud paust rommetvedt,male,49.0,0,0,7.775,0.7775000000000001,knud,rommetvedt
+81,1,3,miss. brigdet delia mcdermott,female,31.0,0,0,7.7875,0.77875,brigdet,mcdermott
+752,0,3,mr. august sigfrid carlsson,male,28.0,0,0,7.7958,0.77958,august,carlsson
+393,0,3,mr. erik johansson,male,22.0,0,0,7.7958,0.77958,erik,johansson
+389,1,3,mr. carl olof jansson,male,21.0,0,0,7.7958,0.77958,carl,jansson
+685,0,3,mr. eberhard thelander fischer,male,18.0,0,0,7.7958,0.77958,eberhard,fischer
+496,0,3,mr. olof svensson,male,24.0,0,0,7.7958,0.77958,olof,svensson
+145,1,3,mr. august edvard andersson,male,27.0,0,0,7.7958,0.77958,august,andersson
+50,0,3,mr. richard cater nosworthy,male,21.0,0,0,7.8,0.78,richard,nosworthy
+549,0,3,mr. timothy o'brien,male,21.0,0,0,7.8292,0.7829200000000001,timothy,o'brien
+650,1,3,miss. hanora o'leary,female,16.0,0,0,7.8292,0.7829200000000001,hanora,o'leary
+191,1,3,miss. carla christine nielsine andersen-jensen,female,19.0,1,0,7.8542,0.78542,carla,andersen-jensen
+767,0,3,mr. niels peder jensen,male,48.0,0,0,7.8542,0.78542,niels,jensen
+701,0,3,mr. henrik juul hansen,male,26.0,1,0,7.8542,0.78542,henrik,hansen
+394,0,3,miss. elina olsson,female,31.0,0,0,7.8542,0.78542,elina,olsson
+14,0,3,miss. hulda amanda adolfina vestrom,female,14.0,0,0,7.8542,0.78542,hulda,vestrom
+174,0,3,mr. klas albin klasen,male,18.0,1,1,7.8542,0.78542,klas,klasen
+279,0,3,mr. nils johan goransson olsson,male,28.0,0,0,7.8542,0.78542,nils,olsson
+637,0,3,mr. hans peder jensen,male,20.0,0,0,7.8542,0.78542,hans,jensen
+90,0,3,mr. paul edvin andreasson,male,20.0,0,0,7.8542,0.78542,paul,andreasson
+620,0,3,mr. henry damsgaard hansen,male,21.0,0,0,7.8542,0.78542,henry,hansen
+566,1,3,mr. carl jonsson,male,32.0,0,0,7.8542,0.78542,carl,jonsson
+829,0,3,mr. albert augustsson,male,23.0,0,0,7.8542,0.78542,albert,augustsson
+313,1,3,miss. helmina josefina nilsson,female,26.0,0,0,7.8542,0.78542,helmina,nilsson
+419,0,3,mr. leo zimmerman,male,29.0,0,0,7.875,0.7875000000000001,leo,zimmerman
+356,1,3,miss. mary mcgovern,female,22.0,0,0,7.8792,0.7879200000000001,mary,mcgovern
+357,1,3,miss. helen mary mockler,female,23.0,0,0,7.8792,0.7879200000000001,helen,mockler
+28,1,3,miss. ellen o'dwyer,female,24.0,0,0,7.8792,0.7879200000000001,ellen,o'dwyer
+43,1,3,miss. margaret delia devaney,female,19.0,0,0,7.8792,0.7879200000000001,margaret,devaney
+806,0,3,mr. william alexander,male,26.0,0,0,7.8875,0.7887500000000001,william,alexander
+408,0,3,mr. todor sdycoff,male,42.0,0,0,7.8958,0.7895800000000001,todor,sdycoff
+790,0,3,mr. ristiu dantcheff,male,25.0,0,0,7.8958,0.7895800000000001,ristiu,dantcheff
+558,0,3,mr. husein sivic,male,40.0,0,0,7.8958,0.7895800000000001,husein,sivic
+311,0,3,mr. ignjac hendekovic,male,28.0,0,0,7.8958,0.7895800000000001,ignjac,hendekovic
+598,0,3,mr. petco slabenoff,male,42.0,0,0,7.8958,0.7895800000000001,petco,slabenoff
+563,0,3,mr. ilia stoytcheff,male,19.0,0,0,7.8958,0.7895800000000001,ilia,stoytcheff
+222,0,3,mr. christo nenkoff,male,22.0,0,0,7.8958,0.7895800000000001,christo,nenkoff
+292,0,3,mr. ivan mineff,male,24.0,0,0,7.8958,0.7895800000000001,ivan,mineff
+104,0,3,mr. stoytcho mionoff,male,28.0,0,0,7.8958,0.7895800000000001,stoytcho,mionoff
+285,0,3,mr. penko naidenoff,male,22.0,0,0,7.8958,0.7895800000000001,penko,naidenoff
+107,0,3,mr. tido rekic,male,38.0,0,0,7.8958,0.7895800000000001,tido,rekic
+516,0,3,mr. stefo pavlovic,male,32.0,0,0,7.8958,0.7895800000000001,stefo,pavlovic
+625,0,3,mr. guentcho bostandyeff,male,26.0,0,0,7.8958,0.7895800000000001,guentcho,bostandyeff
+518,0,3,mr. janko vovk,male,22.0,0,0,7.8958,0.7895800000000001,janko,vovk
+843,0,3,mr. marin markoff,male,35.0,0,0,7.8958,0.7895800000000001,marin,markoff
+452,1,3,mr. ivan jalsevac,male,29.0,0,0,7.8958,0.7895800000000001,ivan,jalsevac
+319,0,3,mr. yoto danoff,male,27.0,0,0,7.8958,0.7895800000000001,yoto,danoff
+100,0,3,mr. pastcho petroff,male,29.0,0,0,7.8958,0.7895800000000001,pastcho,petroff
+749,0,3,mr. lalio jonkoff,male,23.0,0,0,7.8958,0.7895800000000001,lalio,jonkoff
+603,0,3,mr. milan karaic,male,30.0,0,0,7.8958,0.7895800000000001,milan,karaic
+877,0,3,mr. johann markun,male,33.0,0,0,7.8958,0.7895800000000001,johann,markun
+29,0,3,mr. lalio todoroff,male,23.0,0,0,7.8958,0.7895800000000001,lalio,todoroff
+129,0,3,mr. jozef drazenoic,male,33.0,0,0,7.8958,0.7895800000000001,jozef,drazenoic
+874,0,3,mr. kristo laleff,male,23.0,0,0,7.8958,0.7895800000000001,kristo,laleff
+382,0,3,mr. vasil plotcharsky,male,27.0,0,0,7.8958,0.7895800000000001,vasil,plotcharsky
+873,0,3,mr. nedelio petroff,male,19.0,0,0,7.8958,0.7895800000000001,nedelio,petroff
+647,0,3,mr. mito mitkoff,male,23.0,0,0,7.8958,0.7895800000000001,mito,mitkoff
+735,0,3,mr. minko nankoff,male,32.0,0,0,7.8958,0.7895800000000001,minko,nankoff
+653,0,3,mr. alexander radeff,male,27.0,0,0,7.8958,0.7895800000000001,alexander,radeff
+734,0,3,mr. kanio ivanoff,male,20.0,0,0,7.8958,0.7895800000000001,kanio,ivanoff
+333,0,3,mr. mitto denkoff,male,30.0,0,0,7.8958,0.7895800000000001,mitto,denkoff
+643,0,3,mr. liudevit cor,male,19.0,0,0,7.8958,0.7895800000000001,liudevit,cor
+866,0,3,mr. cerin balkic,male,26.0,0,0,7.8958,0.7895800000000001,cerin,balkic
+75,0,3,mr. ivan staneff,male,23.0,0,0,7.8958,0.7895800000000001,ivan,staneff
+99,0,3,miss. matilda petranec,female,28.0,0,0,7.8958,0.7895800000000001,matilda,petranec
+188,0,3,mr. stjepan turcin,male,36.0,0,0,7.8958,0.7895800000000001,stjepan,turcin
+67,1,3,miss. erna alexandra andersson,female,17.0,4,2,7.925,0.7925,erna,andersson
+398,1,3,mr. juha niskanen,male,39.0,0,0,7.925,0.7925,juha,niskanen
+2,1,3,miss. laina heikkinen,female,26.0,0,0,7.925,0.7925,laina,heikkinen
+740,1,3,mr. juho stranden,male,31.0,0,0,7.925,0.7925,juho,stranden
+576,1,3,mr. eiriik jussila,male,32.0,0,0,7.925,0.7925,eiriik,jussila
+812,0,3,miss. wendla maria heininen,female,23.0,0,0,7.925,0.7925,wendla,heininen
+114,0,3,mr. edvard pekoniemi,male,21.0,0,0,7.925,0.7925,edvard,pekoniemi
+380,0,3,mr. juho tikkanen,male,32.0,0,0,7.925,0.7925,juho,tikkanen
+725,0,3,miss. pieta sofia ilmakangas,female,25.0,1,0,7.925,0.7925,pieta,ilmakangas
+390,0,3,mr. johan birger gustafsson,male,28.0,2,0,7.925,0.7925,johan,gustafsson
+633,0,3,mr. antti gustaf leinonen,male,32.0,0,0,7.925,0.7925,antti,leinonen
+836,0,3,mr. ilmari rudolf alhomaki,male,20.0,0,0,7.925,0.7925,ilmari,alhomaki
+661,1,3,mr. eino william lindqvist,male,20.0,1,0,7.925,0.7925,eino,lindqvist
+103,0,3,mr. anders vilhelm gustafsson,male,37.0,2,0,7.925,0.7925,anders,gustafsson
+525,0,3,mr. johan werner salonen,male,39.0,0,0,7.925,0.7925,johan,salonen
+215,1,3,miss. eliina honkanen,female,27.0,0,0,7.925,0.7925,eliina,honkanen
+172,0,3,mr. antti wilhelm sivola,male,21.0,0,0,7.925,0.7925,antti,sivola
+412,1,3,mr. johan julian sundman,male,44.0,0,0,7.925,0.7925,johan,sundman
+22,1,3,miss. anna mcgowan,female,15.0,0,0,8.0292,0.80292,anna,mcgowan
+89,0,3,mr. emil christmann,male,29.0,0,0,8.05,0.8050000000000002,emil,christmann
+560,0,3,mr. john simmons,male,40.0,0,0,8.05,0.8050000000000002,john,simmons
+94,0,3,mr. charles joseph shorney,male,22.0,0,0,8.05,0.8050000000000002,charles,shorney
+810,0,3,mr. ernest portage tomlin,male,30.5,0,0,8.05,0.8050000000000002,ernest,tomlin
+12,0,3,mr. william henry saundercock,male,20.0,0,0,8.05,0.8050000000000002,william,saundercock
+370,0,3,mr. william thomas beavan,male,19.0,0,0,8.05,0.8050000000000002,william,beavan
+754,0,3,mr. thomas leonard theobald,male,34.0,0,0,8.05,0.8050000000000002,thomas,theobald
+600,0,3,mr. ernst william torber,male,44.0,0,0,8.05,0.8050000000000002,ernst,torber
+44,0,3,mr. william john rogers,male,30.0,0,0,8.05,0.8050000000000002,william,rogers
+399,0,3,mr. john adams,male,26.0,0,0,8.05,0.8050000000000002,john,adams
+413,0,3,mrs. thomas (annie louise rowley) meek,female,32.0,0,0,8.05,0.8050000000000002,thomas,meek
+88,0,3,mr. francesco celotti,male,24.0,0,0,8.05,0.8050000000000002,francesco,celotti
+281,1,3,mr. edward arthur dorking,male,19.0,0,0,8.05,0.8050000000000002,edward,dorking
+426,1,3,mr. berk (berk trembisky) pickard,male,32.0,0,0,8.05,0.8050000000000002,berk,pickard
+302,0,3,mr. howard hugh williams,male,28.0,0,0,8.05,0.8050000000000002,howard,williams
+336,1,3,mr. karl edwart dahl,male,45.0,0,0,8.05,0.8050000000000002,karl,dahl
+561,0,3,miss. (marion ogden) meanwell,female,62.0,0,0,8.05,0.8050000000000002,(marion,meanwell
+86,0,3,mr. selman francis slocovski,male,20.0,0,0,8.05,0.8050000000000002,selman,slocovski
+111,0,3,mr. david john barton,male,22.0,0,0,8.05,0.8050000000000002,david,barton
+571,0,3,mr. alfred george john rush,male,16.0,0,0,8.05,0.8050000000000002,alfred,rush
+479,0,3,mr. richard henry rouse,male,50.0,0,0,8.05,0.8050000000000002,richard,rouse
+219,1,3,mr. victor francis sunderland,male,16.0,0,0,8.05,0.8050000000000002,victor,sunderland
+458,0,3,mr. william morley,male,34.0,0,0,8.05,0.8050000000000002,william,morley
+461,0,3,mr. simon maisner,male,34.0,0,0,8.05,0.8050000000000002,simon,maisner
+120,0,3,mr. leonard charles moore,male,19.0,0,0,8.05,0.8050000000000002,leonard,moore
+37,0,3,mr. ernest charles cann,male,21.0,0,0,8.05,0.8050000000000002,ernest,cann
+76,0,3,mr. rahamin haim moutal,male,28.0,0,0,8.05,0.8050000000000002,rahamin,moutal
+203,1,3,mr. gurshon cohen,male,18.0,0,0,8.05,0.8050000000000002,gurshon,cohen
+693,0,3,mr. james kelly,male,44.0,0,0,8.05,0.8050000000000002,james,kelly
+451,0,3,mr. joseph peduzzi,male,24.0,0,0,8.05,0.8050000000000002,joseph,peduzzi
+4,0,3,mr. william henry allen,male,35.0,0,0,8.05,0.8050000000000002,william,allen
+221,0,3,mr. george henry green,male,51.0,0,0,8.05,0.8050000000000002,george,green
+485,0,3,mr. francis william somerton,male,30.0,0,0,8.05,0.8050000000000002,francis,somerton
+833,0,3,mr. maurice sirota,male,20.0,0,0,8.05,0.8050000000000002,maurice,sirota
+585,0,3,mr. eliezer gilinski,male,22.0,0,0,8.05,0.8050000000000002,eliezer,gilinski
+586,0,3,mr. joseph murdlin,male,22.0,0,0,8.05,0.8050000000000002,joseph,murdlin
+611,0,3,mr. william alfred brocklebank,male,35.0,0,0,8.05,0.8050000000000002,william,brocklebank
+673,0,3,mr. frederick charles sawyer,male,24.5,0,0,8.05,0.8050000000000002,frederick,sawyer
+491,0,3,mr. edward roland stanley,male,21.0,0,0,8.05,0.8050000000000002,edward,stanley
+156,0,3,mr. harry corn,male,30.0,0,0,8.05,0.8050000000000002,harry,corn
+151,0,3,mr. alfonzo meo,male,55.5,0,0,8.05,0.8050000000000002,alfonzo,meo
+665,0,3,mr. jacob cook,male,43.0,0,0,8.05,0.8050000000000002,jacob,cook
+508,0,3,mr. james webber,male,66.0,0,0,8.05,0.8050000000000002,james,webber
+441,1,3,mr. bernt johannesen-bratthammer,male,29.0,0,0,8.1125,0.8112500000000001,bernt,johannesen-bratthammer
+677,0,3,miss. katie peters,female,28.0,0,0,8.1375,0.81375,katie,peters
+66,0,3,mr. ernest james crease,male,19.0,0,0,8.1583,0.81583,ernest,crease
+830,0,3,mr. owen george allum,male,18.0,0,0,8.3,0.8300000000000001,owen,allum
+765,0,3,mr. daniel danielsen gronnestad,male,32.0,0,0,8.3625,0.8362500000000002,daniel,gronnestad
+196,0,3,mr. karl siegwart andreas olsen,male,42.0,0,1,8.4042,0.84042,karl,olsen
+649,0,3,mr. johannes halvorsen kalvik,male,21.0,0,0,8.4333,0.8433299999999999,johannes,kalvik
+5,0,3,the great and mighty sir borgle bangle bob the millionth,male,27.0,0,0,8.4583,0.84583,great,millionth
+799,1,3,master. assad alexander thomas,male,0.42,0,1,8.5167,0.85167,assad,thomas
+102,0,3,mr. gustaf joel johansson,male,33.0,0,0,8.6542,0.86542,gustaf,johansson
+68,0,3,mr. vincenz kink,male,26.0,2,0,8.6625,0.86625,vincenz,kink
+283,0,3,mr. ivan stankovic,male,33.0,0,0,8.6625,0.86625,ivan,stankovic
+402,0,3,miss. marija oreskovic,female,20.0,0,0,8.6625,0.86625,marija,oreskovic
+840,0,3,mr. jeso culumovic,male,17.0,0,0,8.6625,0.86625,jeso,culumovic
+157,0,3,mr. mile smiljanic,male,37.0,0,0,8.6625,0.86625,mile,smiljanic
+468,0,3,mr. luka cacic,male,38.0,0,0,8.6625,0.86625,luka,cacic
+721,0,3,mr. luka oreskovic,male,20.0,0,0,8.6625,0.86625,luka,oreskovic
+531,0,3,miss. marija cacic,female,30.0,0,0,8.6625,0.86625,marija,cacic
+832,0,3,mr. jakob pasic,male,21.0,0,0,8.6625,0.86625,jakob,pasic
+817,1,3,mr. nikola lulic,male,27.0,0,0,8.6625,0.86625,nikola,lulic
+162,0,3,mr. jovo calic,male,17.0,0,0,8.6625,0.86625,jovo,calic
+347,0,3,mr. jovan dimic,male,42.0,0,0,8.6625,0.86625,jovan,dimic
+497,0,3,mr. petar calic,male,17.0,0,0,8.6625,0.86625,petar,calic
+793,1,3,mrs. mara osman,female,31.0,0,0,8.6833,0.8683299999999999,mara,osman
+581,0,3,mr. uscher paulner,male,16.0,0,0,8.7125,0.8712500000000001,uscher,paulner
+291,0,3,miss. aloisia haas,female,24.0,0,0,8.85,0.885,aloisia,haas
+869,0,3,mr. victor vander cruyssen,male,47.0,0,0,9.0,0.9,victor,cruyssen
+79,0,3,mr. achille waelens,male,22.0,0,0,9.0,0.9,achille,waelens
+137,0,3,mr. olaf elon osen,male,16.0,0,0,9.2167,0.92167,olaf,osen
+348,0,3,mr. nils martin odahl,male,23.0,0,0,9.225,0.9225,nils,odahl
+679,0,3,mr. thor anderson olsvigen,male,20.0,0,0,9.225,0.9225,thor,olsvigen
+224,0,3,mr. karl ivar sven berglund,male,22.0,0,0,9.35,0.935,karl,berglund
+851,1,3,mrs. sam (leah rosen) aks,female,18.0,0,1,9.35,0.935,sam,aks
+40,0,3,mrs. johan (johanna persdotter larsson) ahlin,female,40.0,1,0,9.475,0.9475,johan,ahlin
+710,0,3,mr. august viktor larsson,male,29.0,0,0,9.4833,0.94833,august,larsson
+748,0,3,mr. johannes joseph vande velde,male,33.0,0,0,9.5,0.9500000000000001,johannes,velde
+284,1,3,mr. theodore de mulder,male,30.0,0,0,9.5,0.9500000000000001,theodore,mulder
+80,1,3,mr. jan baptist sheerlinck,male,29.0,0,0,9.5,0.9500000000000001,jan,sheerlinck
+438,0,3,mr. leon hampe,male,20.0,0,0,9.5,0.9500000000000001,leon,hampe
+199,0,3,mr. nestor cyriel vande walle,male,28.0,0,0,9.5,0.9500000000000001,nestor,walle
+766,0,3,mr. rene aime lievens,male,24.0,0,0,9.5,0.9500000000000001,rene,lievens
+864,0,3,mr. philemon van melkebeke,male,23.0,0,0,9.5,0.9500000000000001,philemon,melkebeke
+353,0,3,mr. leo peter vanden steen,male,28.0,0,0,9.5,0.9500000000000001,leo,steen
+280,0,3,mr. alfons de pelsmaeker,male,16.0,0,0,9.5,0.9500000000000001,alfons,pelsmaeker
+480,1,3,mrs. (hedwig) turkula,female,63.0,0,0,9.5875,0.9587500000000001,(hedwig),turkula
+500,0,3,miss. kristina sofia laitinen,female,37.0,0,0,9.5875,0.9587500000000001,kristina,laitinen
+112,0,3,miss. katriina jussila,female,20.0,1,0,9.825,0.9824999999999999,katriina,jussila
+400,0,3,miss. mari aina jussila,female,21.0,1,0,9.825,0.9824999999999999,mari,jussila
+471,0,3,miss. ida sofia strandberg,female,22.0,0,0,9.8375,0.9837500000000001,ida,strandberg
+674,1,3,miss. anna sofia turja,female,18.0,0,0,9.8417,0.98417,anna,turja
+872,0,3,mr. alfred ossian gustafsson,male,20.0,0,0,9.8458,0.9845800000000001,alfred,gustafsson
+684,0,3,mr. branko dakic,male,19.0,0,0,10.1708,1.01708,branko,dakic
+204,0,3,miss. telma matilda strom,female,2.0,0,1,10.4625,1.0462500000000001,telma,strom
+250,0,3,mrs. wilhelm (elna matilda persson) strom,female,29.0,1,1,10.4625,1.0462500000000001,wilhelm,strom
+879,0,2,mr. frederick james banfield,male,28.0,0,0,10.5,1.05,frederick,banfield
+263,0,2,mr. david reeves,male,36.0,0,0,10.5,1.05,david,reeves
+808,0,2,mr. richard james slemen,male,35.0,0,0,10.5,1.05,richard,slemen
+436,0,2,mr. johan henrik johannesson kvillner,male,31.0,0,0,10.5,1.05,johan,kvillner
+55,1,2,miss. emily rugg,female,21.0,0,0,10.5,1.05,emily,rugg
+669,0,2,mr. henry michael mitchell,male,70.0,0,0,10.5,1.05,henry,mitchell
+69,0,2,mr. stephen curnow jenkin,male,32.0,0,0,10.5,1.05,stephen,jenkin
+225,1,2,mr. william john mellors,male,19.0,0,0,10.5,1.05,william,mellors
+567,1,2,mr. george harris,male,62.0,0,0,10.5,1.05,george,harris
+218,0,2,mr. walter harris,male,30.0,0,0,10.5,1.05,walter,harris
+837,0,2,mr. thomas charles mudd,male,16.0,0,0,10.5,1.05,thomas,mudd
+513,1,2,mrs. (amelia milley) lemore,female,34.0,0,0,10.5,1.05,(amelia,lemore
+616,0,2,mr. lawrence gavey,male,26.0,0,0,10.5,1.05,lawrence,gavey
+233,0,2,mr. robert william norman leyson,male,24.0,0,0,10.5,1.05,robert,leyson
+237,0,2,mr. frederick william pengelly,male,19.0,0,0,10.5,1.05,frederick,pengelly
+83,1,2,miss. bertha ilett,female,17.0,0,0,10.5,1.05,bertha,ilett
+523,1,2,miss. lucy ridsdale,female,50.0,0,0,10.5,1.05,lucy,ridsdale
+455,1,2,miss. ellen toomey,female,50.0,0,0,10.5,1.05,ellen,toomey
+65,1,2,mrs. (elizabeth ramell) nye,female,29.0,0,0,10.5,1.05,(elizabeth,nye
+396,0,2,dr. alfred pain,male,23.0,0,0,10.5,1.05,alfred,pain
+241,0,2,mr. reginald charles coleridge,male,29.0,0,0,10.5,1.05,reginald,coleridge
+768,0,2,mrs. (mary) mack,female,57.0,0,0,10.5,1.05,(mary),mack
+714,1,2,miss. edwina celia troutt,female,27.0,0,0,10.5,1.05,edwina,troutt
+33,0,2,mr. edward h wheadon,male,66.0,0,0,10.5,1.05,edward,wheadon
+878,0,3,miss. gerda ulrika dahlberg,female,22.0,0,0,10.5167,1.05167,gerda,dahlberg
+8,1,3,mrs. oscar w (elisabeth vilhelmina berg) johnson,female,27.0,0,2,11.1333,1.1133300000000002,oscar,johnson
+171,1,3,miss. eleanor ileen johnson,female,1.0,1,1,11.1333,1.1133300000000002,eleanor,johnson
+865,1,3,master. harold theodor johnson,male,4.0,1,1,11.1333,1.1133300000000002,harold,johnson
+39,1,3,miss. jamila nicola-yarred,female,14.0,1,0,11.2417,1.1241700000000001,jamila,nicola-yarred
+124,1,3,master. elias nicola-yarred,male,12.0,1,0,11.2417,1.1241700000000001,elias,nicola-yarred
+753,0,2,mr. percy andrew bailey,male,18.0,0,0,11.5,1.1500000000000001,percy,bailey
+143,0,2,mr. edgardo samuel andrew,male,18.0,0,0,11.5,1.1500000000000001,edgardo,andrew
+857,0,2,mr. frederick edward giles,male,21.0,1,0,11.5,1.1500000000000001,frederick,giles
+526,0,2,mr. richard george hocking,male,23.0,2,1,11.5,1.1500000000000001,richard,hocking
+387,1,2,miss. bertha lehmann,female,17.0,0,0,12.0,1.2000000000000002,bertha,lehmann
+238,0,2,mr. george henry hunt,male,33.0,0,0,12.275,1.2275,george,hunt
+476,1,3,miss. hildur e hirvonen,female,2.0,0,1,12.2875,1.22875,hildur,hirvonen
+320,1,2,miss. hilda mary slayter,female,30.0,0,0,12.35,1.235,hilda,slayter
+301,1,2,miss. nora a keane,female,46.0,0,0,12.35,1.235,nora,keane
+623,0,2,rev. charles leonard kirkland,male,57.0,0,0,12.35,1.235,charles,kirkland
+747,1,3,master. meier moor,male,6.0,0,1,12.475,1.2475,meier,moor
+773,1,3,miss. virginia ethel emanuel,female,5.0,0,0,12.475,1.2475,virginia,emanuel
+78,1,3,miss. elizabeth dowdell,female,30.0,0,0,12.475,1.2475,elizabeth,dowdell
+819,1,3,mrs. (beila) moor,female,27.0,0,1,12.475,1.2475,(beila),moor
+149,0,2,rev. robert james bateman,male,51.0,0,0,12.525,1.2525000000000002,robert,bateman
+397,1,2,mrs. william h (jessie l) trout,female,28.0,0,0,12.65,1.2650000000000001,william,trout
+290,0,2,mr. rene jacques levy,male,36.0,0,0,12.875,1.2875,rene,levy
+440,1,2,ms. encarnacion reynaldo,female,28.0,0,0,13.0,1.3,encarnacion,reynaldo
+719,0,2,mr. henry price hodges,male,50.0,0,0,13.0,1.3,henry,hodges
+655,0,2,mr. george floyd eitemiller,male,23.0,0,0,13.0,1.3,george,eitemiller
+804,0,2,mr. august meyer,male,39.0,0,0,13.0,1.3,august,meyer
+286,1,2,mr. masabumi hosono,male,42.0,0,0,13.0,1.3,masabumi,hosono
+796,0,2,mr. martin ponesell,male,34.0,0,0,13.0,1.3,martin,ponesell
+416,0,2,mr. william john matthews,male,30.0,0,0,13.0,1.3,william,matthews
+415,1,2,miss. lyyli karoliina silven,female,18.0,0,2,13.0,1.3,lyyli,silven
+718,0,2,mr. william henry gillespie,male,34.0,0,0,13.0,1.3,william,gillespie
+573,1,2,miss. ethel garside,female,34.0,0,0,13.0,1.3,ethel,garside
+711,0,2,mr. samuel greenberg,male,52.0,0,0,13.0,1.3,samuel,greenberg
+227,0,2,mr. arne jonas fahlstrom,male,18.0,0,0,13.0,1.3,arne,fahlstrom
+882,0,2,rev. juozas montvila,male,27.0,0,0,13.0,1.3,juozas,montvila
+133,0,2,mr. samuel james hayden sobey,male,25.0,0,0,13.0,1.3,samuel,sobey
+148,0,2,rev. thomas roussel davids byles,male,42.0,0,0,13.0,1.3,thomas,byles
+670,1,2,mr. charles wilhelms,male,31.0,0,0,13.0,1.3,charles,wilhelms
+177,0,2,mr. reginald hale,male,30.0,0,0,13.0,1.3,reginald,hale
+861,1,2,mrs. (karolina) bystrom,female,42.0,0,0,13.0,1.3,(karolina),bystrom
+791,0,2,mr. richard otter,male,39.0,0,0,13.0,1.3,richard,otter
+860,0,2,mr. john william gill,male,24.0,0,0,13.0,1.3,john,gill
+190,0,2,mr. william carbines,male,19.0,0,0,13.0,1.3,william,carbines
+198,0,2,miss. henriette yrois,female,24.0,0,0,13.0,1.3,henriette,yrois
+122,1,2,miss. susan webber,female,32.5,0,0,13.0,1.3,susan,webber
+460,0,2,mr. jacob christian milling,male,48.0,0,0,13.0,1.3,jacob,milling
+212,0,2,mr. hans kristensen givard,male,30.0,0,0,13.0,1.3,hans,givard
+220,0,2,mr. james h bracken,male,27.0,0,0,13.0,1.3,james,bracken
+189,1,2,mrs. (rosa) pinsky,female,32.0,0,0,13.0,1.3,(rosa),pinsky
+729,0,2,mr. william john berriman,male,23.0,0,0,13.0,1.3,william,berriman
+663,0,2,mr. reginald fenton butler,male,25.0,0,0,13.0,1.3,reginald,butler
+344,1,2,miss. marion elsie smith,female,40.0,0,0,13.0,1.3,marion,smith
+21,1,2,mr. lawrence beesley,male,34.0,0,0,13.0,1.3,lawrence,beesley
+343,1,2,miss. amelia brown,female,24.0,0,0,13.0,1.3,amelia,brown
+730,0,2,mr. moses aaron troupiansky,male,23.0,0,0,13.0,1.3,moses,troupiansky
+325,1,2,mrs. (ada e hall) ball,female,36.0,0,0,13.0,1.3,(ada,ball
+355,0,2,miss. annie clemmer funk,female,38.0,0,0,13.0,1.3,annie,funk
+341,0,2,mr. charles frederick waddington sedgwick,male,25.0,0,0,13.0,1.3,charles,sedgwick
+340,0,2,mr. erik gustaf collander,male,28.0,0,0,13.0,1.3,erik,collander
+342,0,2,mr. stanley hubert fox,male,36.0,0,0,13.0,1.3,stanley,fox
+743,1,2,miss. anna sinkkonen,female,30.0,0,0,13.0,1.3,anna,sinkkonen
+17,1,2,the great and mighty sir borgle bangle bob the millionth,male,23.0,0,0,13.0,1.3,great,millionth
+632,1,2,miss. mary davis,female,28.0,0,0,13.0,1.3,mary,davis
+385,1,2,miss. kate buss,female,36.0,0,0,13.0,1.3,kate,buss
+688,1,3,miss. manca karun,female,4.0,0,1,13.4167,1.3416700000000001,manca,karun
+231,0,2,mr. ernst adolf sjostedt,male,59.0,0,0,13.5,1.35,ernst,sjostedt
+692,0,2,mr. charles henry chapman,male,52.0,0,0,13.5,1.35,charles,chapman
+703,1,2,mrs. florence kelly,female,45.0,0,0,13.5,1.35,florence,kelly
+559,0,2,mr. robert douglas norman,male,28.0,0,0,13.5,1.35,robert,norman
+470,1,2,mrs. amin s (marie marthe thuillard) jerwan,female,23.0,0,0,13.7917,1.3791700000000002,amin,jerwan
+862,1,2,miss. asuncion duran y more,female,27.0,1,0,13.8583,1.3858300000000001,asuncion,more
+544,1,2,mr. julian padro y manent,male,27.0,0,0,13.8625,1.3862500000000002,julian,manent
+315,0,2,dr. ernest moraweck,male,54.0,0,0,14.0,1.4000000000000001,ernest,moraweck
+856,0,3,mr. claus peter hansen,male,41.0,2,0,14.1083,1.41083,claus,hansen
+613,0,3,mr. ernst gilbert danbom,male,34.0,1,1,14.4,1.4400000000000002,ernst,danbom
+420,0,3,mrs. ernst gilbert (anna sigrid maria brogren) danbom,female,28.0,1,1,14.4,1.4400000000000002,ernst,danbom
+617,0,3,mr. antoni yasbeck,male,27.0,1,0,14.4542,1.4454200000000001,antoni,yasbeck
+699,0,3,miss. saiide barbara,female,18.0,0,1,14.4542,1.4454200000000001,saiide,barbara
+110,0,3,miss. hileni zabour,female,14.5,1,0,14.4542,1.4454200000000001,hileni,zabour
+72,0,3,mr. apostolos chronopoulos,male,26.0,1,0,14.4542,1.4454200000000001,apostolos,chronopoulos
+360,0,3,mrs. (catherine david) barbara,female,45.0,0,1,14.4542,1.4454200000000001,(catherine,barbara
+826,1,3,mrs. antoni (selini alexander) yasbeck,female,15.0,1,0,14.4542,1.4454200000000001,antoni,yasbeck
+239,0,3,miss. thamine zabour,female,19.0,1,0,14.4542,1.4454200000000001,thamine,zabour
+575,0,3,mrs. joseph (maria elias) caram,female,18.0,1,0,14.4583,1.44583,joseph,caram
+113,0,3,miss. malake attalah,female,17.0,0,0,14.4583,1.44583,malake,attalah
+492,0,3,mr. gerious yousseff,male,26.0,0,0,14.4583,1.44583,gerious,yousseff
+535,0,3,mr. samuel beard risien,male,69.0,0,0,14.5,1.4500000000000002,samuel,risien
+131,0,3,mrs. alexander a (grace charity laury) robins,female,47.0,1,0,14.5,1.4500000000000002,alexander,robins
+152,0,3,mr. austin blyler van billiard,male,40.5,0,2,14.5,1.4500000000000002,austin,billiard
+756,0,3,mr. john garfirth,male,23.0,0,0,14.5,1.4500000000000002,john,garfirth
+751,1,2,master. viljo hamalainen,male,0.67,1,1,14.5,1.4500000000000002,viljo,hamalainen
+246,1,2,mrs. william (anna) hamalainen,female,24.0,0,2,14.5,1.4500000000000002,william,hamalainen
+572,0,3,mr. george patchett,male,19.0,0,0,14.5,1.4500000000000002,george,patchett
+583,0,2,mr. john denzil jarvis,male,47.0,0,0,15.0,1.5,john,jarvis
+134,0,2,mr. emile richard,male,23.0,0,0,15.0458,1.50458,emile,richard
+180,0,2,mr. rene pernot,male,39.0,0,0,15.05,1.5050000000000001,rene,pernot
+494,0,3,mr. frederick william shellard,male,55.0,0,0,15.1,1.51,frederick,shellard
+139,0,3,mrs. joseph (sultana) boulos,female,40.0,0,2,15.2458,1.52458,joseph,boulos
+64,1,3,master. gerios moubarek,male,7.0,1,1,15.2458,1.52458,gerios,moubarek
+848,0,3,miss. nourelain boulos,female,9.0,1,1,15.2458,1.52458,nourelain,boulos
+254,1,3,mrs. darwis (hanne youssef razi) touma,female,29.0,0,2,15.2458,1.52458,darwis,touma
+706,1,3,master. halim gonios moubarek,male,4.0,1,1,15.2458,1.52458,halim,moubarek
+240,1,3,miss. katherine murphy,female,18.0,1,0,15.5,1.55,katherine,murphy
+362,0,3,mr. thomas o'brien,male,27.0,1,0,15.5,1.55,thomas,o'brien
+654,0,3,mrs. john (catherine) bourke,female,32.0,1,1,15.5,1.55,john,bourke
+609,1,3,miss. margaret jane murphy,female,18.0,1,0,15.5,1.55,margaret,murphy
+187,0,3,mr. john bourke,male,40.0,1,1,15.5,1.55,john,bourke
+185,1,3,mrs. thomas (johanna godfrey) o'brien,female,26.0,1,0,15.5,1.55,thomas,o'brien
+45,0,3,mr. denis lennon,male,20.0,1,0,15.5,1.55,denis,lennon
+602,0,3,mr. edvard bengtsson lindell,male,36.0,1,0,15.55,1.5550000000000002,edvard,lindell
+379,1,3,miss. maria nakid,female,1.0,0,2,15.7417,1.57417,maria,nakid
+619,1,3,mr. sahid nakid,male,20.0,1,1,15.7417,1.57417,sahid,nakid
+160,1,2,mrs. james (elizabeth inglis milne) watt,female,40.0,0,0,15.75,1.5750000000000002,james,watt
+205,0,3,mr. karl alfred backstrom,male,32.0,1,0,15.85,1.585,karl,backstrom
+401,0,3,mr. pekka pietari hakkarainen,male,28.0,1,0,15.85,1.585,pekka,hakkarainen
+141,1,3,mrs. pekka pietari (elin matilda dolck) hakkarainen,female,24.0,1,0,15.85,1.585,pekka,hakkarainen
+84,1,3,mrs. karl alfred (maria mathilda gustafsson) backstrom,female,33.0,3,0,15.85,1.585,karl,backstrom
+346,1,3,master. william loch coutts,male,3.0,1,1,15.9,1.59,william,coutts
+486,1,3,master. eden leslie coutts,male,9.0,1,1,15.9,1.59,eden,coutts
+15,1,2,the great and mighty sir borgle bangle bob the millionth,female,55.0,0,0,16.0,1.6,great,millionth
+614,0,3,mrs. william arthur (cordelia k stanlick) lobb,female,26.0,1,0,16.1,1.6100000000000003,william,lobb
+345,1,3,mrs. thomas henry (mary e finck) davison,female,34.0,1,0,16.1,1.6100000000000003,thomas,davison
+252,0,3,mr. william arthur lobb,male,30.0,1,0,16.1,1.6100000000000003,william,lobb
+731,0,3,mr. leslie williams,male,28.5,0,0,16.1,1.6100000000000003,leslie,williams
+159,0,3,mr. john hatfield cribb,male,44.0,0,1,16.1,1.6100000000000003,john,cribb
+428,1,3,mrs. percival (florence kate white) thorneycroft,female,33.0,1,0,16.1,1.6100000000000003,percival,thorneycroft
+739,0,3,mr. neal mcnamee,male,24.0,1,0,16.1,1.6100000000000003,neal,mcnamee
+621,0,3,mr. david john bowen,male,21.0,0,0,16.1,1.6100000000000003,david,bowen
+636,0,3,mr. percival thorneycroft,male,37.0,1,0,16.1,1.6100000000000003,percival,thorneycroft
+10,1,3,miss. marguerite rut sandstrom,female,4.0,1,1,16.7,1.67,marguerite,sandstrom
+392,1,3,mrs. hjalmar (agnes charlotta bengtsson) sandstrom,female,24.0,0,2,16.7,1.67,hjalmar,sandstrom
+556,1,3,mrs. guillaume joseph (emma) de messemaeker,female,36.0,1,0,17.4,1.74,guillaume,messemaeker
+48,0,3,mrs. josef (josefine franchi) arnold-franchi,female,18.0,1,0,17.8,1.7800000000000002,josef,arnold-franchi
+351,0,3,mr. josef arnold-franchi,male,25.0,1,0,17.8,1.7800000000000002,josef,arnold-franchi
+18,0,3,mrs. julius (emelia maria vandemoortele) vander planke,female,31.0,1,0,18.0,1.8,julius,planke
+38,0,3,miss. augusta maria vander planke,female,18.0,2,0,18.0,1.8,augusta,planke
+331,0,3,mr. leo edmondus vander planke,male,16.0,2,0,18.0,1.8,leo,planke
+405,1,2,master. william rowe richards,male,3.0,1,1,18.75,1.875,william,richards
+827,1,2,master. george sibley richards,male,0.83,1,1,18.75,1.875,george,richards
+434,1,2,mrs. sidney (emily hocking) richards,female,24.0,2,3,18.75,1.875,sidney,richards
+206,1,3,mr. nassef cassem albimona,male,26.0,0,0,18.7875,1.8787500000000001,nassef,albimona
+727,0,3,mr. houssein g n hassan,male,11.0,0,0,18.7875,1.8787500000000001,houssein,hassan
+445,1,3,miss. marie catherine baclini,female,5.0,2,1,19.2583,1.92583,marie,baclini
+466,1,3,miss. helene barbara baclini,female,0.75,2,1,19.2583,1.92583,helene,baclini
+641,1,3,miss. eugenie baclini,female,0.75,2,1,19.2583,1.92583,eugenie,baclini
+854,1,3,mrs. solomon (latifa qurban) baclini,female,24.0,0,3,19.2583,1.92583,solomon,baclini
+443,1,2,miss. madeleine violet mellinger,female,13.0,0,1,19.5,1.9500000000000002,madeleine,mellinger
+270,1,2,mrs. (elizabeth anne maidment) mellinger,female,41.0,0,1,19.5,1.9500000000000002,(elizabeth,mellinger
+487,0,3,mr. konrad mathias reiersen hagland,male,19.0,1,0,19.9667,1.99667,konrad,hagland
+448,0,3,mr. ingvald olai olsen hagland,male,28.0,1,0,19.9667,1.99667,ingvald,hagland
+253,0,3,mrs. viktor (helena wilhelmina) rosblom,female,41.0,0,2,20.2125,2.0212499999999998,viktor,rosblom
+421,0,3,mr. viktor richard rosblom,male,18.0,1,1,20.2125,2.0212499999999998,viktor,rosblom
+277,1,3,mrs. stanton (rosa hunt) abbott,female,35.0,1,1,20.25,2.025,stanton,abbott
+742,0,3,mr. rossmore edward abbott,male,16.0,1,1,20.25,2.025,rossmore,abbott
+326,1,3,mrs. frank john (emily alice brown) goldsmith,female,31.0,1,1,20.525,2.0524999999999998,frank,goldsmith
+545,0,3,mr. frank john goldsmith,male,33.0,1,1,20.525,2.0524999999999998,frank,goldsmith
+164,1,3,master. frank john william goldsmith,male,9.0,0,2,20.525,2.0524999999999998,frank,goldsmith
+784,1,3,master. bertram vere dean,male,1.0,1,2,20.575,2.0575,bertram,dean
+92,0,3,mr. bertram frank dean,male,26.0,1,2,20.575,2.0575,bertram,dean
+473,0,2,mr. peter henry renouf,male,34.0,1,0,21.0,2.1,peter,renouf
+116,0,2,mr. william john robert turpin,male,29.0,1,0,21.0,2.1,william,turpin
+722,1,2,mrs. peter henry (lillian jefferys) renouf,female,30.0,3,0,21.0,2.1,peter,renouf
+403,0,2,mr. shadrach gale,male,34.0,1,0,21.0,2.1,shadrach,gale
+210,1,2,miss. clear annie cameron,female,35.0,0,0,21.0,2.1,clear,cameron
+41,0,2,mrs. william john robert (dorothy ann wonnacott) turpin,female,27.0,1,0,21.0,2.1,william,turpin
+564,0,3,mrs. nils (alma cornelia berglund) palsson,female,29.0,0,4,21.075,2.1075,nils,palsson
+7,0,3,the great and mighty sir borgle bangle bob the millionth,male,2.0,3,1,21.075,2.1075,great,millionth
+24,0,3,miss. torborg danira palsson,female,8.0,3,1,21.075,2.1075,torborg,palsson
+372,0,3,miss. stina viola palsson,female,3.0,3,1,21.075,2.1075,stina,palsson
+47,0,3,mr. youssef samaan,male,16.0,2,0,21.6792,2.16792,youssef,samaan
+183,1,3,miss. luise gretchen kink-heilmann,female,4.0,0,2,22.025,2.2025,luise,kink-heilmann
+127,1,3,miss. anna peter,female,2.0,1,1,22.3583,2.23583,anna,peter
+530,1,3,mrs. catherine (catherine rizk) peter,female,24.0,0,2,22.3583,2.23583,catherine,peter
+505,0,3,mr. henry margido olsen,male,28.0,0,0,22.525,2.2525,henry,olsen
+97,1,2,mrs. john t (ada julia bone) doling,female,34.0,0,1,23.0,2.3000000000000003,john,doling
+648,1,2,miss. elsie doling,female,18.0,0,1,23.0,2.3000000000000003,elsie,doling
+746,1,2,miss. joan wells,female,4.0,1,1,23.0,2.3000000000000003,joan,wells
+770,1,2,mrs. elizabeth (eliza needs) hocking,female,54.0,1,3,23.0,2.3000000000000003,elizabeth,hocking
+328,1,3,miss. agnes mccoy,female,28.0,2,0,23.25,2.325,agnes,mccoy
+299,1,3,mr. bernard mccoy,male,24.0,2,0,23.25,2.325,bernard,mccoy
+779,0,3,mr. andrew g johnston,male,35.0,1,2,23.45,2.345,andrew,johnston
+884,0,3,miss. catherine helen johnston,female,7.0,1,2,23.45,2.345,catherine,johnston
+306,0,2,mr. samuel abelson,male,30.0,1,0,24.0,2.4000000000000004,samuel,abelson
+870,1,2,mrs. samuel (hannah wizosky) abelson,female,28.0,1,0,24.0,2.4000000000000004,samuel,abelson
+592,0,3,mr. jean baptiste van impe,male,36.0,1,1,24.15,2.415,jean,impe
+417,0,3,miss. catharina van impe,female,10.0,0,2,24.15,2.415,catharina,impe
+795,0,3,mrs. jean baptiste (rosalie paula govaert) van impe,female,30.0,1,1,24.15,2.415,jean,impe
+108,1,3,miss. bertha moran,female,28.0,1,0,24.15,2.415,bertha,moran
+562,0,3,mr. alfred j davies,male,24.0,2,0,24.15,2.415,alfred,davies
+764,0,3,mr. daniel j moran,male,28.0,1,0,24.15,2.415,daniel,moran
+514,0,3,mr. patrick ryan,male,30.0,0,0,24.15,2.415,patrick,ryan
+807,0,3,mr. james lester,male,39.0,0,0,24.15,2.415,james,lester
+482,0,3,miss. jeannie lefebre,female,8.0,3,1,25.4667,2.54667,jeannie,lefebre
+175,0,3,master. henry forbes lefebre,male,5.0,3,1,25.4667,2.54667,henry,lefebre
+228,0,3,miss. mathilde lefebre,female,12.0,3,1,25.4667,2.54667,mathilde,lefebre
+407,0,3,miss. ida lefebre,female,3.0,3,1,25.4667,2.54667,ida,lefebre
+659,0,1,mr. edward pomeroy colley,male,47.0,0,0,25.5875,2.55875,edward,colley
+167,0,1,mr. john d baumann,male,60.0,0,0,25.925,2.5925000000000002,john,baumann
+858,1,1,mrs. frederick joel (margaret welles barron) swift,female,48.0,0,0,25.9292,2.5929200000000003,frederick,swift
+792,1,1,dr. alice (farnham) leader,female,49.0,0,0,25.9292,2.5929200000000003,alice,leader
+248,0,2,rev. ernest courtenay carter,male,54.0,1,0,26.0,2.6,ernest,carter
+591,0,2,mr. john henry chapman,male,37.0,1,0,26.0,2.6,john,chapman
+192,1,2,master. michel m navratil,male,3.0,1,1,26.0,2.6,michel,navratil
+876,1,2,mrs. william (imanita parrish hall) shelley,female,25.0,0,1,26.0,2.6,william,shelley
+132,1,2,mrs. leopold (mathilde francoise pede) weisz,female,29.0,1,0,26.0,2.6,leopold,weisz
+579,0,2,mr. william james downton,male,54.0,0,0,26.0,2.6,william,downton
+52,1,2,mrs. lizzie (elizabeth anne wilkinson) faunthorpe,female,29.0,1,0,26.0,2.6,lizzie,faunthorpe
+850,0,2,mrs. ernest courtenay (lilian hughes) carter,female,44.0,1,0,26.0,2.6,ernest,carter
+147,0,2,mr. michel navratil,male,36.5,0,2,26.0,2.6,michel,navratil
+235,0,2,mr. stephen hold,male,44.0,1,0,26.0,2.6,stephen,hold
+503,1,2,mrs. frederick charles (jane richards) quick,female,33.0,0,2,26.0,2.6,frederick,quick
+282,0,1,mr. richard william smith,male,57.0,0,0,26.0,2.6,richard,smith
+702,0,2,mr. henry samuel morley,male,39.0,0,0,26.0,2.6,henry,morley
+515,1,2,mrs. william a (florence agnes hughes) angle,female,36.0,1,0,26.0,2.6,william,angle
+429,1,2,mrs. charles alexander (alice adelaide slow) louch,female,42.0,1,0,26.0,2.6,charles,louch
+724,0,2,mr. kurt arnold gottfrid bryhl,male,25.0,1,0,26.0,2.6,kurt,bryhl
+424,1,2,miss. kate florence phillips,female,19.0,0,0,26.0,2.6,kate,phillips
+423,1,2,mrs. charles v (ada maria winfield) clarke,female,28.0,1,0,26.0,2.6,charles,clarke
+527,1,2,miss. phyllis may quick,female,2.0,1,1,26.0,2.6,phyllis,quick
+395,0,2,mr. peter david mckane,male,46.0,0,0,26.0,2.6,peter,mckane
+98,0,2,mr. sinai kantor,male,34.0,1,0,26.0,2.6,sinai,kantor
+258,1,2,mrs. (lutie davis) parrish,female,50.0,0,1,26.0,2.6,(lutie,parrish
+338,1,2,master. edmond roger navratil,male,2.0,1,1,26.0,2.6,edmond,navratil
+542,0,1,mr. arthur ernest nicholson,male,64.0,0,0,26.0,2.6,arthur,nicholson
+543,1,2,mrs. edward (ethel clarke) beane,female,19.0,1,0,26.0,2.6,edward,beane
+548,0,2,mr. percival james r sharp,male,27.0,0,0,26.0,2.6,percival,sharp
+20,0,2,mr. joseph j fynney,male,35.0,0,0,26.0,2.6,joseph,fynney
+314,1,2,mrs. sinai (miriam sternin) kantor,female,24.0,1,0,26.0,2.6,sinai,kantor
+310,0,2,mrs. william (anna sylfven) lahtinen,female,26.0,1,1,26.0,2.6,william,lahtinen
+787,0,2,mr. alfred gaskell,male,16.0,0,0,26.0,2.6,alfred,gaskell
+540,1,2,mr. edward beane,male,32.0,1,0,26.0,2.6,edward,beane
+532,1,2,miss. eva miriam hart,female,7.0,0,2,26.25,2.625,eva,hart
+312,0,2,mr. benjamin hart,male,43.0,1,1,26.25,2.625,benjamin,hart
+437,1,2,mrs. benjamin (esther ada bloomfield) hart,female,45.0,1,1,26.25,2.625,benjamin,hart
+236,1,2,miss. marjorie collyer,female,8.0,0,2,26.25,2.625,marjorie,collyer
+797,1,2,mrs. harvey (charlotte annie tate) collyer,female,31.0,1,1,26.25,2.625,harvey,collyer
+634,0,2,mr. harvey collyer,male,31.0,1,1,26.25,2.625,harvey,collyer
+135,1,1,miss. helen monypeny newsom,female,19.0,0,2,26.2833,2.62833,helen,newsom
+704,1,1,mr. edward pennington calderhead,male,42.0,0,0,26.2875,2.62875,edward,calderhead
+698,1,1,mr. spencer victor silverthorne,male,35.0,0,0,26.2875,2.62875,spencer,silverthorne
+509,1,1,mr. james robert mcgough,male,36.0,0,0,26.2875,2.62875,james,mcgough
+569,1,1,mr. john irwin flynn,male,36.0,0,0,26.3875,2.63875,john,flynn
+457,1,1,mr. harry anderson,male,48.0,0,0,26.55,2.6550000000000002,harry,anderson
+552,0,1,mr. george wright,male,62.0,0,0,26.55,2.6550000000000002,george,wright
+853,1,1,mr. peter denis daly,male,51.0,0,0,26.55,2.6550000000000002,peter,daly
+533,0,1,major. archibald willingham butt,male,45.0,0,0,26.55,2.6550000000000002,archibald,butt
+453,0,1,mr. francis davis millet,male,65.0,0,0,26.55,2.6550000000000002,francis,millet
+251,0,1,mr. william thomas stead,male,62.0,0,0,26.55,2.6550000000000002,william,stead
+601,1,1,mr. harry homer,male,35.0,0,0,26.55,2.6550000000000002,harry,homer
+504,1,1,mr. george bradley,male,37.0,0,0,26.55,2.6550000000000002,george,bradley
+11,1,1,the great and mighty sir borgle bangle bob the millionth,female,58.0,0,0,26.55,2.6550000000000002,great,millionth
+427,1,1,mr. mauritz hakan bjornstrom-steffansson,male,28.0,0,0,26.55,2.6550000000000002,mauritz,bjornstrom-steffansson
+708,0,1,mr. herman klaber,male,41.0,0,0,26.55,2.6550000000000002,herman,klaber
+464,0,1,mr. john montgomery smart,male,56.0,0,0,26.55,2.6550000000000002,john,smart
+691,0,1,col. john weir,male,60.0,0,0,26.55,2.6550000000000002,john,weir
+186,1,1,mr. charles hallace romaine,male,45.0,0,0,26.55,2.6550000000000002,charles,romaine
+444,1,1,mr. frederic kimber seward,male,34.0,0,0,26.55,2.6550000000000002,frederic,seward
+216,0,2,mr. sidney samuel jacobsohn,male,42.0,1,0,27.0,2.7,sidney,jacobsohn
+597,1,2,mrs. sidney samuel (amy frances christy) jacobsohn,female,24.0,2,1,27.0,2.7,sidney,jacobsohn
+63,0,1,mr. albert a stewart,male,64.0,0,0,27.7208,2.7720800000000003,albert,stewart
+30,0,1,don. manuel e uruchurtu,male,40.0,0,0,27.7208,2.7720800000000003,manuel,uruchurtu
+293,0,1,mr. ervin g lewy,male,30.0,0,0,27.7208,2.7720800000000003,ervin,lewy
+359,0,2,mr. sebastiano del carlo,male,29.0,1,0,27.7208,2.7720800000000003,sebastiano,carlo
+193,1,1,mrs. james joseph (margaret tobin) brown,female,44.0,0,0,27.7208,2.7720800000000003,james,brown
+449,0,1,mr. benjamin laventall foreman,male,30.0,0,0,27.75,2.7750000000000004,benjamin,foreman
+57,1,2,miss. constance mirium west,female,5.0,1,2,27.75,2.7750000000000004,constance,west
+469,1,2,mrs. edwy arthur (ada mary worth) west,female,33.0,1,2,27.75,2.7750000000000004,edwy,west
+447,0,2,mr. edwy arthur west,male,36.0,1,2,27.75,2.7750000000000004,edwy,west
+639,0,3,miss. margit elizabeth skoog,female,2.0,3,2,27.9,2.79,margit,skoog
+358,0,3,mr. wilhelm skoog,male,40.0,1,4,27.9,2.79,wilhelm,skoog
+815,0,3,master. karl thorsten skoog,male,10.0,3,2,27.9,2.79,karl,skoog
+62,0,3,master. harald skoog,male,4.0,3,2,27.9,2.79,harald,skoog
+631,0,3,miss. mabel skoog,female,9.0,3,2,27.9,2.79,mabel,skoog
+166,0,3,mrs. william (anna bernhardina karlsson) skoog,female,45.0,1,4,27.9,2.79,william,skoog
+329,0,1,mr. austen partner,male,45.5,0,0,28.5,2.85,austen,partner
+176,0,1,miss. ann elizabeth isham,female,50.0,0,0,28.7125,2.87125,ann,isham
+77,1,2,master. alden gates caldwell,male,0.83,0,2,29.0,2.9000000000000004,alden,caldwell
+321,1,2,mrs. albert francis (sylvia mae harbaugh) caldwell,female,22.0,1,1,29.0,2.9000000000000004,albert,caldwell
+170,0,3,master. arthur rice,male,4.0,4,1,29.125,2.9125,arthur,rice
+16,0,3,master. eugene rice,male,2.0,4,1,29.125,2.9125,eugene,rice
+783,0,3,master. george hugh rice,male,8.0,4,1,29.125,2.9125,george,rice
+881,0,3,mrs. william (margaret norton) rice,female,39.0,0,5,29.125,2.9125,william,rice
+276,0,3,master. eric rice,male,7.0,4,1,29.125,2.9125,eric,rice
+835,1,1,mr. pierre marechal,male,29.0,0,0,29.7,2.97,pierre,marechal
+271,0,1,mr. charles h natsch,male,37.0,0,1,29.7,2.97,charles,natsch
+484,0,1,mr. edward austin kent,male,58.0,0,0,29.7,2.97,edward,kent
+736,1,1,mr. walter james hawksford,male,45.0,0,0,30.0,3.0,walter,hawksford
+778,0,1,mr. milton clyde long,male,29.0,0,0,30.0,3.0,milton,long
+883,1,1,miss. margaret edith graham,female,19.0,0,0,30.0,3.0,margaret,graham
+627,1,1,mr. algernon henry wilson barkworth,male,80.0,0,0,30.0,3.0,algernon,barkworth
+577,1,2,miss. julie rachel christy,female,25.0,1,1,30.0,3.0,julie,christy
+885,1,1,mr. karl howell behr,male,26.0,0,0,30.0,3.0,karl,behr
+121,0,2,mr. nicholas nasser,male,32.5,1,0,30.0708,3.00708,nicholas,nasser
+9,1,2,the great and mighty sir borgle bangle bob the millionth,female,14.0,1,0,30.0708,3.00708,great,millionth
+604,1,1,mr. robert williams daniel,male,27.0,0,0,30.5,3.0500000000000003,robert,daniel
+489,0,1,mr. harry markland molson,male,55.0,0,0,30.5,3.0500000000000003,harry,molson
+296,1,1,mr. adolphe saalfeld,male,47.0,0,0,30.5,3.0500000000000003,adolphe,saalfeld
+629,1,1,dr. max stahelin-maeglin,male,32.0,0,0,30.5,3.0500000000000003,max,stahelin-maeglin
+446,1,1,major. arthur godfrey peuchen,male,52.0,0,0,30.5,3.0500000000000003,arthur,peuchen
+789,0,1,mr. william fisher hoyt,male,43.0,0,0,30.6958,3.06958,william,hoyt
+173,0,1,mr. james clinch smith,male,56.0,0,0,30.6958,3.06958,james,smith
+838,1,1,miss. augusta serepeca,female,30.0,0,0,31.0,3.1,augusta,serepeca
+268,0,1,mr. alexander cairns,male,28.0,0,0,31.0,3.1,alexander,cairns
+208,1,1,mr. henry blank,male,40.0,0,0,31.0,3.1,henry,blank
+809,0,3,miss. ebba iris alfrida andersson,female,6.0,4,2,31.275,3.1275,ebba,andersson
+118,0,3,miss. ellis anna maria andersson,female,2.0,4,2,31.275,3.1275,ellis,andersson
+13,0,3,the great and mighty sir borgle bangle bob the millionth,male,39.0,1,5,31.275,3.1275,great,millionth
+538,0,3,miss. ingeborg constanzia andersson,female,9.0,4,2,31.275,3.1275,ingeborg,andersson
+539,0,3,miss. sigrid elisabeth andersson,female,11.0,4,2,31.275,3.1275,sigrid,andersson
+846,0,3,master. sigvard harald elias andersson,male,4.0,4,2,31.275,3.1275,sigvard,andersson
+607,0,3,mrs. anders johan (alfrida konstantia brogren) andersson,female,39.0,1,5,31.275,3.1275,anders,andersson
+232,1,3,miss. lillian gertrud asplund,female,5.0,4,2,31.3875,3.13875,lillian,asplund
+259,1,3,master. edvin rojj felix asplund,male,3.0,4,2,31.3875,3.13875,edvin,asplund
+181,0,3,master. clarence gustaf hugo asplund,male,9.0,4,2,31.3875,3.13875,clarence,asplund
+25,1,3,mrs. carl oscar (selma augusta emilia johansson) asplund,female,38.0,1,5,31.3875,3.13875,carl,asplund
+622,0,1,mr. frederick sutton,male,61.0,0,0,32.3208,3.23208,frederick,sutton
+414,1,2,mrs. james vivian (lulu thorne christian) drew,female,34.0,1,1,32.5,3.25,james,drew
+716,1,2,miss. annie jessie harper,female,6.0,0,1,33.0,3.3000000000000003,annie,harper
+844,0,2,rev. john harper,male,28.0,0,1,33.0,3.3000000000000003,john,harper
+593,1,2,miss. jessie wills leitch,female,31.0,0,0,33.0,3.3000000000000003,jessie,leitch
+169,0,1,mr. wyckoff van der hoef,male,61.0,0,0,33.5,3.35,wyckoff,hoef
+512,0,1,mr. william anderson walker,male,47.0,0,0,34.0208,3.40208,william,walker
+85,0,3,mr. william neal ford,male,16.0,1,3,34.375,3.4375,william,ford
+732,0,3,mrs. edward (margaret ann watson) ford,female,48.0,1,3,34.375,3.4375,edward,ford
+146,0,3,miss. robina maggie ford,female,9.0,2,2,34.375,3.4375,robina,ford
+433,0,3,miss. doolina margaret ford,female,21.0,2,2,34.375,3.4375,doolina,ford
+95,0,1,mr. george b goldschmidt,male,71.0,0,0,34.6542,3.4654200000000004,george,goldschmidt
+349,0,1,mr. fletcher fellows williams-lambert,male,43.0,0,0,35.0,3.5,fletcher,williams-lambert
+54,1,1,mr. hugh woolner,male,46.0,0,0,35.5,3.5500000000000003,hugh,woolner
+23,1,1,mr. william thompson sloper,male,28.0,0,0,35.5,3.5500000000000003,william,sloper
+337,0,1,mr. stephen weart blackwell,male,45.0,0,0,35.5,3.5500000000000003,stephen,blackwell
+644,1,1,col. oberst alfons simonius-blumer,male,56.0,0,0,35.5,3.5500000000000003,oberst,simonius-blumer
+144,0,2,mr. joseph charles nicholls,male,19.0,1,1,36.75,3.6750000000000003,joseph,nicholls
+546,1,2,master. john morgan jr davies,male,8.0,1,1,36.75,3.6750000000000003,john,davies
+813,0,2,mr. albert mallet,male,31.0,1,1,37.0042,3.70042,albert,mallet
+823,1,2,master. andre mallet,male,1.0,0,2,37.0042,3.70042,andre,mallet
+459,0,1,mr. arthur h gee,male,47.0,0,0,38.5,3.85,arthur,gee
+681,0,2,mr. thomas william solomon brown,male,60.0,1,1,39.0,3.9000000000000004,thomas,brown
+182,1,2,master. richard f becker,male,1.0,2,1,39.0,3.9000000000000004,richard,becker
+615,1,2,miss. marion louise becker,female,4.0,2,1,39.0,3.9000000000000004,marion,becker
+667,1,2,mrs. thomas william solomon (elizabeth catherine ford) brown,female,40.0,1,1,39.0,3.9000000000000004,thomas,brown
+849,1,1,miss. mary conover lines,female,16.0,0,1,39.4,3.94,mary,lines
+762,0,1,dr. arthur jackson brewe,male,46.0,0,0,39.6,3.9600000000000004,arthur,brewe
+553,1,1,lady. (lucille christiana sutherland)duff gordon,female,48.0,1,0,39.6,3.9600000000000004,(lucille,gordon
+820,0,3,master. urho abraham panula,male,2.0,4,1,39.6875,3.96875,urho,panula
+683,0,3,mr. jaako arnold panula,male,14.0,4,1,39.6875,3.96875,jaako,panula
+49,0,3,master. juha niilo panula,male,7.0,4,1,39.6875,3.96875,juha,panula
+163,0,3,master. eino viljami panula,male,1.0,4,1,39.6875,3.96875,eino,panula
+264,0,3,mr. ernesti arvid panula,male,16.0,4,1,39.6875,3.96875,ernesti,panula
+635,0,3,mrs. juha (maria emilia ojala) panula,female,41.0,0,5,39.6875,3.96875,juha,panula
+580,0,1,mr. john hugo ross,male,36.0,0,0,40.125,4.0125,john,ross
+605,1,2,mrs. joseph (juliette marie louise lafargue) laroche,female,22.0,1,2,41.5792,4.15792,joseph,laroche
+682,0,2,mr. joseph philippe lemercier laroche,male,25.0,1,2,41.5792,4.15792,joseph,laroche
+42,1,2,miss. simonne marie anne andree laroche,female,3.0,1,2,41.5792,4.15792,simonne,laroche
+599,0,1,mr. charles h harrington,male,37.0,0,0,42.4,4.24,charles,harrington
+384,0,3,master. sidney leonard goodwin,male,1.0,5,2,46.9,4.69,sidney,goodwin
+58,0,3,master. william frederick goodwin,male,11.0,5,2,46.9,4.69,william,goodwin
+477,0,3,master. harold victor goodwin,male,9.0,5,2,46.9,4.69,harold,goodwin
+70,0,3,miss. lillian amy goodwin,female,16.0,5,2,46.9,4.69,lillian,goodwin
+675,0,3,mrs. frederick (augusta tyler) goodwin,female,43.0,1,6,46.9,4.69,frederick,goodwin
+680,0,3,mr. charles edward goodwin,male,14.0,5,2,46.9,4.69,charles,goodwin
+82,0,1,mr. francisco m carrau,male,28.0,0,0,47.1,4.71,francisco,carrau
+536,1,1,miss. hedwig margaritha frolicher,female,22.0,0,2,49.5,4.95,hedwig,frolicher
+490,0,1,mr. ramon artagaveytia,male,71.0,0,0,49.5042,4.95042,ramon,artagaveytia
+707,1,1,mlle. berthe antonine mayne,female,24.0,0,0,49.5042,4.95042,berthe,mayne
+184,0,1,mr. hugh roscoe rood,male,39.0,0,0,50.0,5.0,hugh,rood
+863,0,1,mr. washington augustus ii roebling,male,31.0,0,0,50.4958,5.049580000000001,washington,roebling
+568,1,1,mrs. edward dale (charlotte lamson) appleton,female,53.0,2,0,51.4792,5.14792,edward,appleton
+6,0,1,mr. timothy j mccarthy,male,54.0,0,0,51.8625,5.18625,timothy,mccarthy
+454,1,1,mrs. frederick r (marion) kenyon,female,41.0,1,0,51.8625,5.18625,frederick,kenyon
+109,0,1,mr. walter chamberlain porter,male,47.0,0,0,52.0,5.2,walter,porter
+381,1,1,mrs. alexander oskar (mary aline towner) holverson,female,35.0,1,0,52.0,5.2,alexander,holverson
+709,1,1,mr. elmer zebley taylor,male,48.0,1,0,52.0,5.2,elmer,taylor
+35,0,1,mr. alexander oskar holverson,male,42.0,1,0,52.0,5.2,alexander,holverson
+472,0,1,mr. george quincy clifford,male,40.0,0,0,52.0,5.2,george,clifford
+668,0,1,mr. thornton davidson,male,31.0,1,0,52.0,5.2,thornton,davidson
+666,1,1,mrs. elmer zebley (juliet cummins wright) taylor,female,48.0,1,0,52.0,5.2,elmer,taylor
+867,1,1,mrs. richard leonard (sallie monypeny) beckwith,female,47.0,1,1,52.5542,5.255420000000001,richard,beckwith
+618,1,1,mr. edwin nelson jr kimball,male,42.0,1,0,52.5542,5.255420000000001,edwin,kimball
+247,1,1,mr. richard leonard beckwith,male,37.0,1,1,52.5542,5.255420000000001,richard,beckwith
+720,1,1,mr. norman campbell chambers,male,27.0,1,0,53.1,5.3100000000000005,norman,chambers
+805,1,1,mrs. norman campbell (bertha griggs) chambers,female,33.0,1,0,53.1,5.3100000000000005,norman,chambers
+744,0,1,mr. daniel warner marvin,male,19.0,1,0,53.1,5.3100000000000005,daniel,marvin
+136,0,1,mr. jacques heath futrelle,male,37.0,1,0,53.1,5.3100000000000005,jacques,futrelle
+3,1,1,mrs. jacques heath (lily may peel) futrelle,female,35.0,1,0,53.1,5.3100000000000005,jacques,futrelle
+354,1,1,miss. elsie edith bowerman,female,22.0,0,1,55.0,5.5,elsie,bowerman
+165,1,1,mrs. (edith martha bowerman) chibnall,female,48.0,0,1,55.0,5.5,(edith,chibnall
+368,1,1,mr. george achilles harder,male,25.0,1,0,55.4417,5.54417,george,harder
+431,0,1,mr. william baird silvey,male,50.0,1,0,55.9,5.59,william,silvey
+574,1,1,mrs. william baird (alice munger) silvey,female,39.0,1,0,55.9,5.59,william,silvey
+168,0,3,mr. lee ling,male,28.0,0,0,56.4958,5.64958,lee,ling
+73,1,3,mr. lee bing,male,32.0,0,0,56.4958,5.64958,lee,bing
+834,1,3,mr. chang chip,male,32.0,0,0,56.4958,5.64958,chang,chip
+689,1,3,mr. ali lam,male,37.0,0,0,56.4958,5.64958,ali,lam
+640,1,3,mr. choong foo,male,32.0,0,0,56.4958,5.64958,choong,foo
+506,1,3,mr. fang lang,male,26.0,0,0,56.4958,5.64958,fang,lang
+822,0,3,mr. len lam,male,23.0,0,0,56.4958,5.64958,len,lam
+307,1,1,miss. laura mabel francatelli,female,30.0,0,0,56.9292,5.692920000000001,laura,francatelli
+596,1,1,sir. cosmo edmund duff gordon,male,49.0,1,0,56.9292,5.692920000000001,cosmo,gordon
+777,1,1,mrs. albert adrian (vera gillespie) dick,female,17.0,1,0,57.0,5.7,albert,dick
+687,1,1,mr. albert adrian dick,male,31.0,1,0,57.0,5.7,albert,dick
+520,1,1,mrs. louis albert (ida sophia fischer) hippach,female,44.0,0,1,57.9792,5.79792,louis,hippach
+327,1,1,miss. jean gertrude hippach,female,16.0,0,1,57.9792,5.79792,jean,hippach
+510,1,1,mrs. martin (elizabeth l. barrett) rothschild,female,54.0,1,0,59.4,5.94,martin,rothschild
+91,0,1,mr. herbert fuller chaffee,male,46.0,1,0,61.175,6.1175,herbert,chaffee
+154,0,1,mr. charles duane williams,male,51.0,0,1,61.3792,6.13792,charles,williams
+53,0,1,mr. engelhart cornelius ostby,male,65.0,0,1,61.9792,6.19792,engelhart,ostby
+96,1,1,mr. william bertram greenfield,male,23.0,0,1,63.3583,6.3358300000000005,william,greenfield
+750,1,2,mrs. samuel (jane laver) herman,female,48.0,1,2,65.0,6.5,samuel,herman
+612,1,2,miss. alice herman,female,24.0,1,2,65.0,6.5,alice,herman
+334,0,1,mr. thomas clinton pears,male,29.0,1,0,66.6,6.66,thomas,pears
+150,1,1,mrs. thomas (edith wearne) pears,female,22.0,1,0,66.6,6.66,thomas,pears
+638,1,1,mlle. emma sagesser,female,24.0,0,0,69.3,6.93,emma,sagesser
+367,1,1,mme. leontine pauline aubart,female,24.0,0,0,69.3,6.93,leontine,aubart
+158,0,3,master. thomas henry sage,male,5.0,8,2,69.55,6.955,thomas,sage
+859,0,3,miss. dorothy edith sage,female,14.0,8,2,69.55,6.955,dorothy,sage
+842,0,3,mr. douglas bullen sage,male,18.0,8,2,69.55,6.955,douglas,sage
+322,0,3,mr. george john jr sage,male,20.0,8,2,69.55,6.955,george,sage
+179,0,3,miss. constance gladys sage,female,8.0,8,2,69.55,6.955,constance,sage
+200,0,3,mr. frederick sage,male,17.0,8,2,69.55,6.955,frederick,sage
+788,0,3,miss. stella anna sage,female,21.0,8,2,69.55,6.955,stella,sage
+741,0,1,capt. edward gifford crosby,male,70.0,1,1,71.0,7.1000000000000005,edward,crosby
+537,1,1,miss. harriet r crosby,female,36.0,0,2,71.0,7.1000000000000005,harriet,crosby
+1,1,1,mrs. john bradley (florence briggs thayer) cumings,female,38.0,1,0,71.2833,7.12833,john,cumings
+119,0,2,mr. stanley george hickman,male,21.0,2,0,73.5,7.3500000000000005,stanley,hickman
+383,0,2,mr. charles henry davies,male,18.0,0,0,73.5,7.3500000000000005,charles,davies
+662,0,2,mr. lewis hickman,male,32.0,2,0,73.5,7.3500000000000005,lewis,hickman
+652,0,2,mr. leonard mark hickman,male,24.0,2,0,73.5,7.3500000000000005,leonard,hickman
+71,0,2,mr. ambrose jr hood,male,21.0,0,0,73.5,7.3500000000000005,ambrose,hood
+364,1,1,mrs. frank manley (anna sophia atkinson) warren,female,60.0,1,0,75.25,7.525,frank,warren
+217,1,1,miss. albina bazzani,female,32.0,0,0,76.2917,7.629170000000001,albina,bazzani
+51,1,1,mrs. henry sleeper (myna haxtun) harper,female,49.0,1,0,76.7292,7.672920000000001,henry,harper
+678,1,1,mr. hammad hassab,male,27.0,0,0,76.7292,7.672920000000001,hammad,hassab
+642,1,1,mr. henry sleeper harper,male,48.0,1,0,76.7292,7.672920000000001,henry,harper
+101,0,1,mr. richard frasar white,male,21.0,0,1,77.2875,7.72875,richard,white
+123,0,1,mr. percival wayland white,male,54.0,0,1,77.2875,7.72875,percival,white
+624,1,1,miss. gretchen fiske longley,female,21.0,0,0,77.9583,7.79583,gretchen,longley
+761,1,1,mrs. john c (anna andrews) hogeboom,female,51.0,1,0,77.9583,7.79583,john,hogeboom
+273,1,1,miss. kornelia theodosia andrews,female,63.0,1,0,77.9583,7.79583,kornelia,andrews
+493,1,1,miss. elizabeth mussey eustis,female,54.0,1,0,78.2667,7.82667,elizabeth,eustis
+588,1,1,mrs. walter bertram (martha eustis) stephenson,female,52.0,1,0,78.2667,7.82667,walter,stephenson
+288,1,1,miss. ellen barber,female,26.0,0,0,78.85,7.885,ellen,barber
+737,0,1,mr. tyrell william cavendish,male,36.0,1,0,78.85,7.885,tyrell,cavendish
+138,0,1,mr. victor giglio,male,24.0,0,0,79.2,7.920000000000001,victor,giglio
+255,1,1,mrs. gertrude maybelle thorne,female,38.0,0,0,79.2,7.920000000000001,gertrude,thorne
+785,0,1,mr. benjamin guggenheim,male,46.0,0,0,79.2,7.920000000000001,benjamin,guggenheim
+584,1,1,mr. maxmillian frolicher-stehli,male,60.0,1,1,79.2,7.920000000000001,maxmillian,frolicher-stehli
+582,1,1,miss. ruth taussig,female,18.0,0,2,79.65,7.965000000000001,ruth,taussig
+260,0,1,mr. emil taussig,male,52.0,1,1,79.65,7.965000000000001,emil,taussig
+555,1,1,mrs. emil (tillie mandelbaum) taussig,female,39.0,1,1,79.65,7.965000000000001,emil,taussig
+60,1,1,miss. amelie icard,female,38.0,0,0,80.0,8.0,amelie,icard
+825,1,1,mrs. george nelson (martha evelyn) stone,female,62.0,0,0,80.0,8.0,george,stone
+442,1,1,master. washington dodge,male,4.0,0,2,81.8583,8.185830000000001,washington,dodge
+373,1,1,mrs. edgar joseph (leila saks) meyer,female,25.0,1,0,82.1708,8.217080000000001,edgar,meyer
+34,0,1,mr. edgar joseph meyer,male,28.0,1,0,82.1708,8.217080000000001,edgar,meyer
+308,1,1,miss. margaret bechstein hays,female,24.0,0,0,83.1583,8.31583,margaret,hays
+875,1,1,mrs. thomas jr (lily alexenia wilson) potter,female,56.0,0,1,83.1583,8.31583,thomas,potter
+831,1,1,miss. sara rebecca compton,female,39.0,1,1,83.1583,8.31583,sara,compton
+229,1,1,mrs. henry birkhardt (irene wallach) harris,female,35.0,1,0,83.475,8.3475,henry,harris
+61,0,1,mr. henry birkhardt harris,male,45.0,1,0,83.475,8.3475,henry,harris
+256,1,1,miss. gladys cherry,female,30.0,0,0,86.5,8.65,gladys,cherry
+501,1,1,miss. roberta maioni,female,16.0,0,0,86.5,8.65,roberta,maioni
+755,1,1,the countess. of (lucy noel martha dyer-edwards) rothes,female,33.0,0,0,86.5,8.65,countess.,rothes
+845,1,1,mrs. samuel l (edwiga grabowska) goldenberg,female,40.0,1,0,89.1042,8.91042,samuel,goldenberg
+450,1,1,mr. samuel l goldenberg,male,49.0,1,0,89.1042,8.91042,samuel,goldenberg
+410,1,1,miss. daisy e minahan,female,33.0,1,0,90.0,9.0,daisy,minahan
+483,1,1,mrs. frederick maxfield (jane anne forby) hoyt,female,35.0,1,0,90.0,9.0,frederick,hoyt
+223,1,1,mr. frederick maxfield hoyt,male,38.0,1,0,90.0,9.0,frederick,hoyt
+244,0,1,dr. william edward minahan,male,44.0,2,0,90.0,9.0,william,minahan
+481,1,1,mr. dickinson h bishop,male,25.0,1,0,91.0792,9.10792,dickinson,bishop
+289,1,1,mrs. dickinson h (helen walton) bishop,female,19.0,1,0,91.0792,9.10792,dickinson,bishop
+517,1,1,miss. anne perreault,female,30.0,0,0,93.5,9.35,anne,perreault
+816,1,1,mrs. charles melville (clara jennings gregg) hays,female,52.0,1,1,93.5,9.35,charles,hays
+541,0,1,mr. walter donald douglas,male,50.0,1,0,106.425,10.6425,walter,douglas
+534,1,1,miss. bertha leroy,female,30.0,0,0,106.425,10.6425,bertha,leroy
+305,1,1,mrs. victor de satode (maria josefa perez de soto y vallejo) penasco y castellana,female,17.0,1,0,108.9,10.89,victor,castellana
+502,0,1,mr. victor de satode penasco y castellana,male,18.0,1,0,108.9,10.89,victor,castellana
+304,1,1,miss. margaret fleming,female,42.0,0,0,110.8833,11.088330000000001,margaret,fleming
+695,0,1,mr. john borland thayer,male,49.0,1,1,110.8833,11.088330000000001,john,thayer
+578,1,1,mrs. john borland (marian longstreth morris) thayer,female,39.0,1,1,110.8833,11.088330000000001,john,thayer
+547,1,1,mr. john borland jr thayer,male,17.0,0,2,110.8833,11.088330000000001,john,thayer
+656,0,1,mr. arthur webster newell,male,58.0,0,2,113.275,11.3275,arthur,newell
+214,1,1,miss. madeleine newell,female,31.0,1,0,113.275,11.3275,madeleine,newell
+391,1,1,miss. marjorie newell,female,23.0,1,0,113.275,11.3275,marjorie,newell
+432,1,1,miss. lucile polk carter,female,14.0,1,2,120.0,12.0,lucile,carter
+759,1,1,mrs. william ernest (lucile polk) carter,female,36.0,1,2,120.0,12.0,william,carter
+798,1,1,master. william thornton ii carter,male,11.0,1,2,120.0,12.0,william,carter
+388,1,1,mr. william ernest carter,male,36.0,1,2,120.0,12.0,william,carter
+332,1,1,mrs. henry william (clara heinsheimer) frauenthal,female,42.0,1,0,133.65,13.365000000000002,henry,frauenthal
+657,1,1,dr. henry william frauenthal,male,50.0,2,0,133.65,13.365000000000002,henry,frauenthal
+317,1,1,mrs. frederic oakley (margaretta corning stone) spedden,female,40.0,1,1,134.5,13.450000000000001,frederic,spedden
+335,1,1,miss. elizabeth margaret burns,female,41.0,0,0,134.5,13.450000000000001,elizabeth,burns
+371,0,1,mr. sante ringhini,male,22.0,0,0,135.6333,13.56333,sante,ringhini
+267,1,1,miss. amelia bissette,female,35.0,0,0,135.6333,13.56333,amelia,bissette
+323,1,1,miss. marie grice young,female,36.0,0,0,135.6333,13.56333,marie,young
+31,1,1,mrs. william augustus (marie eugenie) spencer,female,48.0,1,0,146.5208,14.652080000000002,william,spencer
+194,1,1,miss. elise lurette,female,58.0,0,0,146.5208,14.652080000000002,elise,lurette
+295,0,1,miss. helen loraine allison,female,2.0,1,2,151.55,15.155000000000001,helen,allison
+495,0,1,mrs. hudson j c (bessie waldo daniels) allison,female,25.0,1,2,151.55,15.155000000000001,hudson,allison
+303,1,1,master. hudson trevor allison,male,0.92,1,2,151.55,15.155000000000001,hudson,allison
+705,1,1,miss. alice cleaver,female,22.0,0,0,151.55,15.155000000000001,alice,cleaver
+266,1,1,mrs. william thompson (edith junkins) graham,female,58.0,0,1,153.4625,15.346250000000001,william,graham
+606,1,1,miss. elizabeth w shutes,female,40.0,0,0,153.4625,15.346250000000001,elizabeth,shutes
+330,0,1,mr. george edward graham,male,38.0,0,1,153.4625,15.346250000000001,george,graham
+316,1,1,miss. mary natalie wick,female,31.0,0,2,164.8667,16.48667,mary,wick
+852,1,1,mrs. george dennick (mary hitchcock) wick,female,45.0,1,1,164.8667,16.48667,george,wick
+775,1,1,mrs. edward scott (elisabeth walton mcmillan) robert,female,43.0,0,1,211.3375,21.133750000000003,edward,robert
+726,1,1,miss. elisabeth walton allen,female,29.0,0,0,211.3375,21.133750000000003,elisabeth,allen
+686,1,1,miss. georgette alexandra madill,female,15.0,0,1,211.3375,21.133750000000003,georgette,madill
+375,0,1,mr. harry elkins widener,male,27.0,0,2,211.5,21.150000000000002,harry,widener
+524,0,1,mr. john farthing,male,49.0,0,0,221.7792,22.17792,john,farthing
+554,0,1,mr. victor robbins,male,45.0,0,0,227.525,22.7525,victor,robbins
+378,1,1,miss. rosalie bidois,female,42.0,0,0,227.525,22.7525,rosalie,bidois
+713,1,1,miss. caroline louise endres,female,38.0,0,0,227.525,22.7525,caroline,endres
+697,1,1,mrs. john jacob (madeleine talmadge force) astor,female,18.0,1,0,227.525,22.7525,john,astor
+297,1,1,mrs. james (helene delaudeniere chaput) baxter,female,50.0,0,1,247.5208,24.752080000000003,james,baxter
+117,0,1,mr. quigg edmond baxter,male,24.0,0,1,247.5208,24.752080000000003,quigg,baxter
+738,1,1,miss. susan parker ryerson,female,21.0,2,2,262.375,26.2375,susan,ryerson
+309,1,1,miss. emily borie ryerson,female,18.0,2,2,262.375,26.2375,emily,ryerson
+435,0,1,mr. mark fortune,male,64.0,1,4,263.0,26.3,mark,fortune
+87,1,1,miss. mabel helen fortune,female,23.0,3,2,263.0,26.3,mabel,fortune
+27,0,1,mr. charles alexander fortune,male,19.0,3,2,263.0,26.3,charles,fortune
+339,1,1,miss. alice elizabeth fortune,female,24.0,3,2,263.0,26.3,alice,fortune
+733,1,1,mr. gustave j lesurer,male,35.0,0,0,512.3292,51.23292000000001,gustave,lesurer
+257,1,1,miss. anna ward,female,35.0,0,0,512.3292,51.23292000000001,anna,ward
+676,1,1,mr. thomas drake martinez cardeza,male,36.0,0,1,512.3292,51.23292000000001,thomas,cardeza
