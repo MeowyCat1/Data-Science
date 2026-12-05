@@ -67,3 +67,5 @@ edited["Surname"] = edited["Name"].str.split(" ").str[-1]
 edited.to_html("lesson3/edited.html")
 
 edited.to_csv("lesson3/edited.csv")
+
+print(passengers.groupby("Sex")["Fare"].describe())
