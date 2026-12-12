@@ -20,6 +20,8 @@ squared = numbers ** 2
 
 plt.plot(numbers, squared, marker=".", linestyle="dashdot", color="pink", linewidth=1)
 
+plt.title("y = x^2")
+
 plt.show()
 
 studydata = np.random.default_rng().uniform(0, 6, 5)
